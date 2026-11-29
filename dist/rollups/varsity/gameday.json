@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-11-28",
-    "cleanDate": "11/28",
-    "sport": "Swim & Dive",
-    "eventTime": "09:30 AM",
-    "vsOrAt": "@",
-    "homeOrAway": "Away",
-    "opponent": "OPEN",
-    "opponentMascot": null,
-    "opponentComplete": "OPEN",
-    "location": "Downtown YMCA",
-    "postSlug": "2026-11-28_swim-dive",
-    "posterFile": "2026-11-28_swim-dive.jpg"
-  },
-  {
     "eventDate": "2026-11-30",
     "cleanDate": "11/30",
     "sport": "Girls Basketball",
@@ -320,5 +306,19 @@
     "location": "Sprire Institute",
     "postSlug": "2026-12-19_swim-dive",
     "posterFile": "2026-12-19_swim-dive.jpg"
+  },
+  {
+    "eventDate": "2026-12-20",
+    "cleanDate": "12/20",
+    "sport": "Girls Wrestling",
+    "eventTime": "10:00 AM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "Hubbard Girls",
+    "opponentMascot": null,
+    "opponentComplete": "Hubbard Girls",
+    "location": "Hubbard High School",
+    "postSlug": "2026-12-20_girls-wrestling",
+    "posterFile": "2026-12-20_girls-wrestling.jpg"
   }
 ]
