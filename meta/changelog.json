@@ -1,88 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-11T18:37:46.041Z",
-    "added": [
-      {
-        "eventId": "0e90b4af-70d1-48a2-9a02-092062add4bd",
-        "eventDate": "2026-09-08",
-        "sport": "Girls Soccer",
-        "levelLabel": "JV",
-        "vsOrAt": "vs",
-        "opponentComplete": "Kenston Bombers",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      },
-      {
-        "eventId": "28d705a5-f4a5-4d80-b927-ce8a52b48b67",
-        "eventDate": "2026-09-08",
-        "sport": "Boys Soccer",
-        "levelLabel": "JV",
-        "vsOrAt": "vs",
-        "opponentComplete": "Boardman Spartans",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      }
-    ],
-    "removed": [
-      {
-        "eventId": "e8d1af2d-5d14-4dc5-bbbe-e93040b923cd",
-        "eventDate": "2026-09-08",
-        "sport": "Boys Soccer",
-        "levelLabel": "JV",
-        "vsOrAt": "vs",
-        "opponentComplete": "Boardman Spartans",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      },
-      {
-        "eventId": "013618e4-b8b9-4ea4-9836-9cdc59666982",
-        "eventDate": "2026-10-03",
-        "sport": "Girls Soccer",
-        "levelLabel": "JV",
-        "vsOrAt": "vs",
-        "opponentComplete": "Boardman Spartans",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      }
-    ],
-    "changed": [
-      {
-        "eventId": "493c93ea-e5c9-434d-902e-b5c4b5d67581",
-        "eventDate": "2026-10-03",
-        "sport": "Girls Soccer",
-        "levelLabel": "Varsity",
-        "vsOrAt": "vs",
-        "opponentComplete": "Boardman Spartans",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null,
-        "fields": [
-          "eventTime"
-        ],
-        "before": {
-          "eventTime": "12:00 PM"
-        },
-        "after": {
-          "eventTime": "10:00 AM"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-11T19:41:39.123Z",
     "added": [
       {
@@ -31371,5 +31288,95 @@
       }
     ],
     "changed": []
+  },
+  {
+    "generatedAt": "2026-11-29T18:21:09.435Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "355478f2-79c6-423c-ac6c-0e9bd7a04d2b",
+        "eventDate": "2026-11-30",
+        "sport": "Girls Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "@",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": [
+      {
+        "eventId": "6fa26f47-51d2-4bd0-bc15-c3a0c82ec1d8",
+        "eventDate": "2026-11-30",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null,
+        "fields": [
+          "eventTime"
+        ],
+        "before": {
+          "eventTime": "07:00 PM"
+        },
+        "after": {
+          "eventTime": "06:00 PM"
+        }
+      },
+      {
+        "eventId": "f6ddb21c-0a90-43e5-bb59-a30353720fa0",
+        "eventDate": "2026-12-03",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Champion Golden Flashes",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null,
+        "fields": [
+          "opponent"
+        ],
+        "before": {
+          "opponent": "Struthers"
+        },
+        "after": {
+          "opponent": "Champion"
+        }
+      },
+      {
+        "eventId": "77f15d21-8f75-42b0-a0fa-5ed42cfe9710",
+        "eventDate": "2027-01-07",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Cardinal Mooney Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null,
+        "fields": [
+          "opponent",
+          "location"
+        ],
+        "before": {
+          "opponent": "Struthers",
+          "location": "Struthers High School"
+        },
+        "after": {
+          "opponent": "Cardinal Mooney",
+          "location": "Cardinal Mooney High School"
+        }
+      }
+    ]
   }
 ]
