@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-11-30",
-    "cleanDate": "11/30",
-    "sport": "Girls Basketball",
-    "eventTime": "06:00 PM",
-    "vsOrAt": "@",
-    "homeOrAway": "Away",
-    "opponent": "Canfield",
-    "opponentMascot": "Cardinals",
-    "opponentComplete": "Canfield Cardinals",
-    "location": "Canfield High School",
-    "postSlug": "2026-11-30_girls-basketball",
-    "posterFile": "2026-11-30_girls-basketball.jpg"
-  },
-  {
     "eventDate": "2026-12-03",
     "cleanDate": "12/03",
     "sport": "Girls Basketball",
@@ -334,5 +320,19 @@
     "location": "Crestview High School (Columbiana)",
     "postSlug": "2026-12-21_girls-basketball",
     "posterFile": "2026-12-21_girls-basketball.jpg"
+  },
+  {
+    "eventDate": "2026-12-22",
+    "cleanDate": "12/22",
+    "sport": "Boys Basketball",
+    "eventTime": "07:00 PM",
+    "vsOrAt": "vs",
+    "homeOrAway": "Home",
+    "opponent": "Canfield",
+    "opponentMascot": "Cardinals",
+    "opponentComplete": "Canfield Cardinals",
+    "location": "Poland Seminary High School",
+    "postSlug": "2026-12-22_boys-basketball",
+    "posterFile": "2026-12-22_boys-basketball.jpg"
   }
 ]
