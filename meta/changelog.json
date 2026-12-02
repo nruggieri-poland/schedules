@@ -1,25 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-12T10:52:33.647Z",
-    "added": [],
-    "removed": [
-      {
-        "eventId": "496ba308-cc0f-44af-943e-56b1e80d7b4b",
-        "eventDate": "2025-08-11",
-        "sport": "Girls Golf",
-        "levelLabel": "Varsity",
-        "vsOrAt": "vs",
-        "opponentComplete": "Niles Red Dragons",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      }
-    ],
-    "changed": []
-  },
-  {
     "generatedAt": "2026-08-12T12:29:52.732Z",
     "added": [],
     "removed": [
@@ -31391,5 +31371,75 @@
       }
     ],
     "changed": []
+  },
+  {
+    "generatedAt": "2026-12-02T08:28:27.262Z",
+    "added": [
+      {
+        "eventId": "2faeb3b4-5ba3-4896-ab1b-5405820f0eac",
+        "eventDate": "2027-01-07",
+        "sport": "Girls Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "@",
+        "opponentComplete": "Cardinal Mooney Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "removed": [
+      {
+        "eventId": "a0a8d8df-80d8-437d-8a30-a2ae1e7e5872",
+        "eventDate": "2025-12-01",
+        "sport": "Girls Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "vs",
+        "opponentComplete": "Badger Braves",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "cd8cb9c8-e773-489c-9b43-7778a57f9c58",
+        "eventDate": "2025-12-01",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Badger Braves",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": [
+      {
+        "eventId": "77f15d21-8f75-42b0-a0fa-5ed42cfe9710",
+        "eventDate": "2027-01-07",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Cardinal Mooney Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null,
+        "fields": [
+          "eventTime"
+        ],
+        "before": {
+          "eventTime": "06:00 PM"
+        },
+        "after": {
+          "eventTime": "06:15 PM"
+        }
+      }
+    ]
   }
 ]

@@ -1,27 +1,13 @@
 {
-  "generatedAt": "2026-11-30T07:38:51.841Z",
-  "added": [],
-  "removed": [
+  "generatedAt": "2026-12-02T08:28:27.262Z",
+  "added": [
     {
-      "eventId": "535723bd-7bb8-4b80-a398-6a2b913aea0c",
-      "eventDate": "2025-11-29",
-      "sport": "Boys Wrestling",
-      "levelLabel": "Varsity",
+      "eventId": "2faeb3b4-5ba3-4896-ab1b-5405820f0eac",
+      "eventDate": "2027-01-07",
+      "sport": "Girls Basketball",
+      "levelLabel": "JV",
       "vsOrAt": "@",
-      "opponentComplete": "Scrimmage",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "5b45b7c0-613e-48ce-92e6-a8c730303a57",
-      "eventDate": "2025-11-29",
-      "sport": "Swim & Dive",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "OPEN",
+      "opponentComplete": "Cardinal Mooney Cardinals",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -29,5 +15,56 @@
       "result": null
     }
   ],
-  "changed": []
+  "removed": [
+    {
+      "eventId": "a0a8d8df-80d8-437d-8a30-a2ae1e7e5872",
+      "eventDate": "2025-12-01",
+      "sport": "Girls Basketball",
+      "levelLabel": "JV",
+      "vsOrAt": "vs",
+      "opponentComplete": "Badger Braves",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "cd8cb9c8-e773-489c-9b43-7778a57f9c58",
+      "eventDate": "2025-12-01",
+      "sport": "Girls Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Badger Braves",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    }
+  ],
+  "changed": [
+    {
+      "eventId": "77f15d21-8f75-42b0-a0fa-5ed42cfe9710",
+      "eventDate": "2027-01-07",
+      "sport": "Girls Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Cardinal Mooney Cardinals",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null,
+      "fields": [
+        "eventTime"
+      ],
+      "before": {
+        "eventTime": "06:00 PM"
+      },
+      "after": {
+        "eventTime": "06:15 PM"
+      }
+    }
+  ]
 }
