@@ -1,25 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-12T12:29:52.732Z",
-    "added": [],
-    "removed": [
-      {
-        "eventId": "5cda1433-db7d-41d8-a50c-4739ceb911fa",
-        "eventDate": "2026-08-12",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Struthers Wildcats",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      }
-    ],
-    "changed": []
-  },
-  {
     "generatedAt": "2026-08-12T16:46:43.918Z",
     "added": [],
     "removed": [],
@@ -31438,6 +31418,62 @@
         },
         "after": {
           "eventTime": "06:15 PM"
+        }
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-03T23:00:39.156Z",
+    "added": [
+      {
+        "eventId": "7271af9c-35dc-4100-9032-3873023dbfba",
+        "eventDate": "2027-04-14",
+        "sport": "Baseball",
+        "levelLabel": "JV",
+        "vsOrAt": "@",
+        "opponentComplete": "Hubbard Eagles",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "9b2e7e1c-b849-434c-a3dd-1d443c841700",
+        "eventDate": "2027-05-12",
+        "sport": "Baseball",
+        "levelLabel": "JV",
+        "vsOrAt": "@",
+        "opponentComplete": "Hubbard Eagles",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "eventId": "924a9a78-fe7b-4afa-8a6c-587ac17ce10b",
+        "eventDate": "2026-12-14",
+        "sport": "Girls Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "vs",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null,
+        "fields": [
+          "opponent"
+        ],
+        "before": {
+          "opponent": "Lakeview"
+        },
+        "after": {
+          "opponent": "Canfield"
         }
       }
     ]

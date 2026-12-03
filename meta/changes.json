@@ -1,28 +1,13 @@
 {
-  "generatedAt": "2026-12-02T08:28:27.262Z",
+  "generatedAt": "2026-12-03T23:00:39.156Z",
   "added": [
     {
-      "eventId": "2faeb3b4-5ba3-4896-ab1b-5405820f0eac",
-      "eventDate": "2027-01-07",
-      "sport": "Girls Basketball",
+      "eventId": "7271af9c-35dc-4100-9032-3873023dbfba",
+      "eventDate": "2027-04-14",
+      "sport": "Baseball",
       "levelLabel": "JV",
       "vsOrAt": "@",
-      "opponentComplete": "Cardinal Mooney Cardinals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    }
-  ],
-  "removed": [
-    {
-      "eventId": "a0a8d8df-80d8-437d-8a30-a2ae1e7e5872",
-      "eventDate": "2025-12-01",
-      "sport": "Girls Basketball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Badger Braves",
+      "opponentComplete": "Hubbard Eagles",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -30,12 +15,12 @@
       "result": null
     },
     {
-      "eventId": "cd8cb9c8-e773-489c-9b43-7778a57f9c58",
-      "eventDate": "2025-12-01",
-      "sport": "Girls Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Badger Braves",
+      "eventId": "9b2e7e1c-b849-434c-a3dd-1d443c841700",
+      "eventDate": "2027-05-12",
+      "sport": "Baseball",
+      "levelLabel": "JV",
+      "vsOrAt": "@",
+      "opponentComplete": "Hubbard Eagles",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -43,27 +28,28 @@
       "result": null
     }
   ],
+  "removed": [],
   "changed": [
     {
-      "eventId": "77f15d21-8f75-42b0-a0fa-5ed42cfe9710",
-      "eventDate": "2027-01-07",
+      "eventId": "924a9a78-fe7b-4afa-8a6c-587ac17ce10b",
+      "eventDate": "2026-12-14",
       "sport": "Girls Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Cardinal Mooney Cardinals",
+      "levelLabel": "JV",
+      "vsOrAt": "vs",
+      "opponentComplete": "Canfield Cardinals",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
       "opponentScore": null,
       "result": null,
       "fields": [
-        "eventTime"
+        "opponent"
       ],
       "before": {
-        "eventTime": "06:00 PM"
+        "opponent": "Lakeview"
       },
       "after": {
-        "eventTime": "06:15 PM"
+        "opponent": "Canfield"
       }
     }
   ]
