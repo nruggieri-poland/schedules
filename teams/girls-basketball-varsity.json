@@ -1008,10 +1008,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 33,
+    "opponentScore": 42,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "Canfield High School",
+        "teamScore": 33,
+        "opponentScore": 42,
+        "result": "Loss"
+      }
+    ],
     "_time24": "18:00"
   },
   {
@@ -1044,10 +1051,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 55,
+    "opponentScore": 32,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Champion High School",
+        "teamScore": 55,
+        "opponentScore": 32,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
