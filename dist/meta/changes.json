@@ -1,11 +1,38 @@
 {
-  "generatedAt": "2026-12-03T23:00:39.156Z",
-  "added": [
+  "generatedAt": "2026-12-04T08:17:00.764Z",
+  "added": [],
+  "removed": [
     {
-      "eventId": "7271af9c-35dc-4100-9032-3873023dbfba",
-      "eventDate": "2027-04-14",
-      "sport": "Baseball",
-      "levelLabel": "JV",
+      "eventId": "0961a785-f72b-484b-bbaf-8a792e79359d",
+      "eventDate": "2025-12-03",
+      "sport": "Boys Basketball",
+      "levelLabel": "Freshman",
+      "vsOrAt": "vs",
+      "opponentComplete": "Hubbard Eagles",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "6d5fcea4-097c-4a10-b760-b88707dee62e",
+      "eventDate": "2025-12-03",
+      "sport": "Boys Basketball",
+      "levelLabel": "7th Grade",
+      "vsOrAt": "vs",
+      "opponentComplete": "Hubbard Eagles",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "2145f262-83d6-4542-b7a2-e073f07e2e99",
+      "eventDate": "2025-12-03",
+      "sport": "Girls Basketball",
+      "levelLabel": "7th Grade",
       "vsOrAt": "@",
       "opponentComplete": "Hubbard Eagles",
       "isCancelled": false,
@@ -15,11 +42,24 @@
       "result": null
     },
     {
-      "eventId": "9b2e7e1c-b849-434c-a3dd-1d443c841700",
-      "eventDate": "2027-05-12",
-      "sport": "Baseball",
-      "levelLabel": "JV",
+      "eventId": "e5af8a72-8451-4869-a2e6-22cc6c1ecea4",
+      "eventDate": "2025-12-03",
+      "sport": "Girls Basketball",
+      "levelLabel": "8th Grade",
       "vsOrAt": "@",
+      "opponentComplete": "Hubbard Eagles",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "af8f2b64-63dc-425d-ae94-79156ffc68bf",
+      "eventDate": "2025-12-03",
+      "sport": "Boys Basketball",
+      "levelLabel": "8th Grade",
+      "vsOrAt": "vs",
       "opponentComplete": "Hubbard Eagles",
       "isCancelled": false,
       "isPostponed": false,
@@ -28,28 +68,49 @@
       "result": null
     }
   ],
-  "removed": [],
   "changed": [
     {
-      "eventId": "924a9a78-fe7b-4afa-8a6c-587ac17ce10b",
-      "eventDate": "2026-12-14",
+      "eventId": "6fa26f47-51d2-4bd0-bc15-c3a0c82ec1d8",
+      "eventDate": "2026-11-30",
       "sport": "Girls Basketball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
       "opponentComplete": "Canfield Cardinals",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 33,
+      "opponentScore": 42,
+      "result": "Loss",
       "fields": [
-        "opponent"
+        "result"
       ],
       "before": {
-        "opponent": "Lakeview"
+        "result": null
       },
       "after": {
-        "opponent": "Canfield"
+        "result": "Loss"
+      }
+    },
+    {
+      "eventId": "f6ddb21c-0a90-43e5-bb59-a30353720fa0",
+      "eventDate": "2026-12-03",
+      "sport": "Girls Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Champion Golden Flashes",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": 55,
+      "opponentScore": 32,
+      "result": "Win",
+      "fields": [
+        "result"
+      ],
+      "before": {
+        "result": null
+      },
+      "after": {
+        "result": "Win"
       }
     }
   ]
