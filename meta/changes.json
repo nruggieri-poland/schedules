@@ -1,33 +1,51 @@
 {
-  "generatedAt": "2026-12-05T05:26:20.980Z",
+  "generatedAt": "2026-12-06T14:18:43.728Z",
   "added": [],
-  "removed": [
+  "removed": [],
+  "changed": [
     {
-      "eventId": "5547bac9-d5fc-493f-9489-a4d0e0cbbaa3",
-      "eventDate": "2025-12-04",
-      "sport": "Girls Basketball",
-      "levelLabel": "JV",
+      "eventId": "75bcdc98-1cca-42e3-9d62-2ae4cd406748",
+      "eventDate": "2026-12-04",
+      "sport": "Boys Basketball",
+      "levelLabel": "Varsity",
       "vsOrAt": "@",
-      "opponentComplete": "Champion Golden Flashes",
+      "opponentComplete": "Austintown Fitch Falcons",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
+      "teamScore": 51,
+      "opponentScore": 55,
+      "result": "Loss",
+      "fields": [
+        "result"
+      ],
+      "before": {
+        "result": null
+      },
+      "after": {
+        "result": "Loss"
+      }
     },
     {
-      "eventId": "d0ded20a-5ec8-4ce4-ac28-ab49c8ca27c1",
-      "eventDate": "2025-12-04",
+      "eventId": "c39e2101-92ee-473b-84f6-5a525b33e44f",
+      "eventDate": "2026-12-05",
       "sport": "Girls Basketball",
       "levelLabel": "Varsity",
       "vsOrAt": "@",
-      "opponentComplete": "Champion Golden Flashes",
+      "opponentComplete": "Boardman Spartans",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
+      "teamScore": 59,
+      "opponentScore": 28,
+      "result": "Win",
+      "fields": [
+        "result"
+      ],
+      "before": {
+        "result": null
+      },
+      "after": {
+        "result": "Win"
+      }
     }
-  ],
-  "changed": []
+  ]
 }
