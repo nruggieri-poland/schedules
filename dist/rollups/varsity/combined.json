@@ -14796,10 +14796,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 51,
+    "opponentScore": 55,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "Austintown Fitch High School",
+        "teamScore": 51,
+        "opponentScore": 55,
+        "result": "Loss"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -14868,10 +14875,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 59,
+    "opponentScore": 28,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Boardman High School",
+        "teamScore": 59,
+        "opponentScore": 28,
+        "result": "Win"
+      }
+    ],
     "_time24": "13:30"
   },
   {

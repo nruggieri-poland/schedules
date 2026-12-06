@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-13T16:07:26.956Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "bb607043-4a39-4194-8d2a-f05b9ea27158",
-        "eventDate": "2026-08-13",
-        "sport": "Boys Golf",
-        "levelLabel": "Varsity",
-        "vsOrAt": "vs",
-        "opponentComplete": "Canfield Cardinals",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 154,
-        "opponentScore": 157,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-14T04:24:36.385Z",
     "added": [],
     "removed": [
@@ -31495,5 +31466,56 @@
       }
     ],
     "changed": []
+  },
+  {
+    "generatedAt": "2026-12-06T14:18:43.728Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "eventId": "75bcdc98-1cca-42e3-9d62-2ae4cd406748",
+        "eventDate": "2026-12-04",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Austintown Fitch Falcons",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 51,
+        "opponentScore": 55,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
+        }
+      },
+      {
+        "eventId": "c39e2101-92ee-473b-84f6-5a525b33e44f",
+        "eventDate": "2026-12-05",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Boardman Spartans",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 59,
+        "opponentScore": 28,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      }
+    ]
   }
 ]
