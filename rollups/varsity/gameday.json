@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-06",
-    "cleanDate": "12/06",
-    "sport": "Girls Wrestling",
-    "eventTime": "09:00 AM",
-    "vsOrAt": "@",
-    "homeOrAway": "Away",
-    "opponent": "Mike Fording Invitational",
-    "opponentMascot": null,
-    "opponentComplete": "Mike Fording Invitational",
-    "location": "Brush High School",
-    "postSlug": "2026-12-06_girls-wrestling",
-    "posterFile": "2026-12-06_girls-wrestling.jpg"
-  },
-  {
     "eventDate": "2026-12-07",
     "cleanDate": "12/07",
     "sport": "Girls Basketball",
@@ -292,5 +278,19 @@
     "location": "East Liverpool High School",
     "postSlug": "2026-12-27_girls-wrestling",
     "posterFile": "2026-12-27_girls-wrestling.jpg"
+  },
+  {
+    "eventDate": "2026-12-28",
+    "cleanDate": "12/28",
+    "sport": "Girls Basketball",
+    "eventTime": "07:00 PM",
+    "vsOrAt": "vs",
+    "homeOrAway": "Home",
+    "opponent": "Springfield",
+    "opponentMascot": "Tigers",
+    "opponentComplete": "Springfield Tigers",
+    "location": "Poland Seminary High School",
+    "postSlug": "2026-12-28_girls-basketball",
+    "posterFile": "2026-12-28_girls-basketball.jpg"
   }
 ]
