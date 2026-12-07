@@ -1,51 +1,46 @@
 {
-  "generatedAt": "2026-12-06T14:18:43.728Z",
+  "generatedAt": "2026-12-07T05:27:12.074Z",
   "added": [],
-  "removed": [],
-  "changed": [
+  "removed": [
     {
-      "eventId": "75bcdc98-1cca-42e3-9d62-2ae4cd406748",
-      "eventDate": "2026-12-04",
-      "sport": "Boys Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Austintown Fitch Falcons",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": 51,
-      "opponentScore": 55,
-      "result": "Loss",
-      "fields": [
-        "result"
-      ],
-      "before": {
-        "result": null
-      },
-      "after": {
-        "result": "Loss"
-      }
-    },
-    {
-      "eventId": "c39e2101-92ee-473b-84f6-5a525b33e44f",
-      "eventDate": "2026-12-05",
-      "sport": "Girls Basketball",
-      "levelLabel": "Varsity",
+      "eventId": "ae76cab5-4ab3-47f4-92ec-a44a6d82664c",
+      "eventDate": "2025-12-06",
+      "sport": "Boys Wrestling",
+      "levelLabel": "Middle School",
       "vsOrAt": "@",
       "opponentComplete": "Boardman Spartans",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": 59,
-      "opponentScore": 28,
-      "result": "Win",
-      "fields": [
-        "result"
-      ],
-      "before": {
-        "result": null
-      },
-      "after": {
-        "result": "Win"
-      }
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "2f1bc455-d0a5-41dd-86b8-520b809f2c3c",
+      "eventDate": "2025-12-06",
+      "sport": "Boys Wrestling",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Poland Dog Duals",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "cb54297c-d00c-4cf7-b872-23590f20d8c4",
+      "eventDate": "2025-12-06",
+      "sport": "Swim & Dive",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Hubbard Eagles",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
     }
-  ]
+  ],
+  "changed": []
 }
