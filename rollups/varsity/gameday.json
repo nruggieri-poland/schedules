@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-07",
-    "cleanDate": "12/07",
-    "sport": "Girls Basketball",
-    "eventTime": "07:00 PM",
-    "vsOrAt": "vs",
-    "homeOrAway": "Home",
-    "opponent": "Hubbard",
-    "opponentMascot": "Eagles",
-    "opponentComplete": "Hubbard Eagles",
-    "location": "Poland Seminary High School",
-    "postSlug": "2026-12-07_girls-basketball",
-    "posterFile": "2026-12-07_girls-basketball.jpg"
-  },
-  {
     "eventDate": "2026-12-08",
     "cleanDate": "12/08",
     "sport": "Boys Basketball",
@@ -292,5 +278,19 @@
     "location": "Poland Seminary High School",
     "postSlug": "2026-12-28_girls-basketball",
     "posterFile": "2026-12-28_girls-basketball.jpg"
+  },
+  {
+    "eventDate": "2026-12-29",
+    "cleanDate": "12/29",
+    "sport": "Boys Basketball",
+    "eventTime": "07:00 PM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "Campbell",
+    "opponentMascot": "Red Devils",
+    "opponentComplete": "Campbell Red Devils",
+    "location": "Campbell Memorial High School",
+    "postSlug": "2026-12-29_boys-basketball",
+    "posterFile": "2026-12-29_boys-basketball.jpg"
   }
 ]
