@@ -1101,10 +1101,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 37,
+    "opponentScore": 48,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "Hubbard High School",
+        "teamScore": 37,
+        "opponentScore": 48,
+        "result": "Loss"
+      }
+    ],
     "_time24": "19:00"
   },
   {

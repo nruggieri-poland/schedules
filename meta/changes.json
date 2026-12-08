@@ -1,14 +1,13 @@
 {
-  "generatedAt": "2026-12-08T09:11:23.847Z",
-  "added": [],
-  "removed": [
+  "generatedAt": "2026-12-08T22:12:21.774Z",
+  "added": [
     {
-      "eventId": "47d296d1-6836-4968-a68e-bd085f4f574f",
-      "eventDate": "2025-12-07",
-      "sport": "Girls Wrestling",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Mike Fording Invitational",
+      "eventId": "065bd15b-0402-4e99-bba3-1323f2c65020",
+      "eventDate": "2026-12-10",
+      "sport": "Boys Basketball",
+      "levelLabel": "8th Grade",
+      "vsOrAt": "vs",
+      "opponentComplete": "PARENT MEETING",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -16,5 +15,29 @@
       "result": null
     }
   ],
-  "changed": []
+  "removed": [],
+  "changed": [
+    {
+      "eventId": "3a95eaf1-6d36-45b7-8f60-0924442e80c3",
+      "eventDate": "2026-12-07",
+      "sport": "Girls Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Hubbard Eagles",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": 37,
+      "opponentScore": 48,
+      "result": "Loss",
+      "fields": [
+        "result"
+      ],
+      "before": {
+        "result": null
+      },
+      "after": {
+        "result": "Loss"
+      }
+    }
+  ]
 }
