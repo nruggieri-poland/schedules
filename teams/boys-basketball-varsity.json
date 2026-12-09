@@ -1152,10 +1152,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 41,
+    "opponentScore": 48,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "Boardman High School",
+        "teamScore": 41,
+        "opponentScore": 48,
+        "result": "Loss"
+      }
+    ],
     "_time24": "19:00"
   },
   {
