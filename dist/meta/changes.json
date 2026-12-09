@@ -1,13 +1,66 @@
 {
-  "generatedAt": "2026-12-08T22:12:21.774Z",
-  "added": [
+  "generatedAt": "2026-12-09T06:48:04.858Z",
+  "added": [],
+  "removed": [
     {
-      "eventId": "065bd15b-0402-4e99-bba3-1323f2c65020",
-      "eventDate": "2026-12-10",
+      "eventId": "1da0cf63-fd86-4f13-96c5-cd9fdb864d1f",
+      "eventDate": "2025-12-08",
+      "sport": "Boys Basketball",
+      "levelLabel": "7th Grade",
+      "vsOrAt": "@",
+      "opponentComplete": "Boardman Spartans",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "0aea95ed-6eb4-4f24-aad7-299a82468efa",
+      "eventDate": "2025-12-08",
+      "sport": "Boys Basketball",
+      "levelLabel": "Freshman",
+      "vsOrAt": "@",
+      "opponentComplete": "Boardman Spartans",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "bfa42d3c-3d63-4113-8be2-5e29da9d4608",
+      "eventDate": "2025-12-08",
+      "sport": "Girls Basketball",
+      "levelLabel": "JV",
+      "vsOrAt": "vs",
+      "opponentComplete": "West Branch Warriors",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "ba2e1c85-1ddb-43e4-9a75-766ac3d37d8c",
+      "eventDate": "2025-12-08",
       "sport": "Boys Basketball",
       "levelLabel": "8th Grade",
+      "vsOrAt": "@",
+      "opponentComplete": "Boardman Spartans",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "63bffad3-c7a0-4a34-931f-6f36ae5ada27",
+      "eventDate": "2025-12-08",
+      "sport": "Girls Basketball",
+      "levelLabel": "Varsity",
       "vsOrAt": "vs",
-      "opponentComplete": "PARENT MEETING",
+      "opponentComplete": "Youngstown East Golden Bears",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -15,18 +68,17 @@
       "result": null
     }
   ],
-  "removed": [],
   "changed": [
     {
-      "eventId": "3a95eaf1-6d36-45b7-8f60-0924442e80c3",
-      "eventDate": "2026-12-07",
-      "sport": "Girls Basketball",
+      "eventId": "04e0da4e-530d-455e-84e0-0c6c52b04140",
+      "eventDate": "2026-12-08",
+      "sport": "Boys Basketball",
       "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Hubbard Eagles",
+      "vsOrAt": "@",
+      "opponentComplete": "Boardman Spartans",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": 37,
+      "teamScore": 41,
       "opponentScore": 48,
       "result": "Loss",
       "fields": [

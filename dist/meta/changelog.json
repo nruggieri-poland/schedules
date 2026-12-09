@@ -1,78 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-14T17:27:00.976Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "cb85a889-e5d4-4aca-b0eb-aaf9a6274071",
-        "eventDate": "2026-08-10",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Ursuline Fighting Irish",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null,
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": "Loss"
-        },
-        "after": {
-          "result": null
-        }
-      },
-      {
-        "eventId": "e2c2f3e5-903a-434f-b5f9-02a4b01b1ba2",
-        "eventDate": "2026-08-13",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Liberty Leopards",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null,
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": "Win"
-        },
-        "after": {
-          "result": null
-        }
-      },
-      {
-        "eventId": "df1cfd6e-0a74-4a6c-839c-577d4d7a3e92",
-        "eventDate": "2026-08-14",
-        "sport": "Boys Golf",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Shenango Wildcats",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 189,
-        "opponentScore": 218,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-14T18:23:30.757Z",
     "added": [],
     "removed": [],
@@ -31407,6 +31334,101 @@
         "isCancelled": false,
         "isPostponed": false,
         "teamScore": 37,
+        "opponentScore": 48,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
+        }
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T06:48:04.858Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "1da0cf63-fd86-4f13-96c5-cd9fdb864d1f",
+        "eventDate": "2025-12-08",
+        "sport": "Boys Basketball",
+        "levelLabel": "7th Grade",
+        "vsOrAt": "@",
+        "opponentComplete": "Boardman Spartans",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "0aea95ed-6eb4-4f24-aad7-299a82468efa",
+        "eventDate": "2025-12-08",
+        "sport": "Boys Basketball",
+        "levelLabel": "Freshman",
+        "vsOrAt": "@",
+        "opponentComplete": "Boardman Spartans",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "bfa42d3c-3d63-4113-8be2-5e29da9d4608",
+        "eventDate": "2025-12-08",
+        "sport": "Girls Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "vs",
+        "opponentComplete": "West Branch Warriors",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "ba2e1c85-1ddb-43e4-9a75-766ac3d37d8c",
+        "eventDate": "2025-12-08",
+        "sport": "Boys Basketball",
+        "levelLabel": "8th Grade",
+        "vsOrAt": "@",
+        "opponentComplete": "Boardman Spartans",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "63bffad3-c7a0-4a34-931f-6f36ae5ada27",
+        "eventDate": "2025-12-08",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Youngstown East Golden Bears",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": [
+      {
+        "eventId": "04e0da4e-530d-455e-84e0-0c6c52b04140",
+        "eventDate": "2026-12-08",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Boardman Spartans",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 41,
         "opponentScore": 48,
         "result": "Loss",
         "fields": [
