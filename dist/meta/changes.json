@@ -1,52 +1,13 @@
 {
-  "generatedAt": "2026-12-09T06:48:04.858Z",
+  "generatedAt": "2026-12-10T12:17:02.711Z",
   "added": [],
   "removed": [
     {
-      "eventId": "1da0cf63-fd86-4f13-96c5-cd9fdb864d1f",
-      "eventDate": "2025-12-08",
+      "eventId": "31418c7f-ba75-4034-bc8f-1879cbe271a8",
+      "eventDate": "2025-12-09",
       "sport": "Boys Basketball",
-      "levelLabel": "7th Grade",
-      "vsOrAt": "@",
-      "opponentComplete": "Boardman Spartans",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "0aea95ed-6eb4-4f24-aad7-299a82468efa",
-      "eventDate": "2025-12-08",
-      "sport": "Boys Basketball",
-      "levelLabel": "Freshman",
-      "vsOrAt": "@",
-      "opponentComplete": "Boardman Spartans",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "bfa42d3c-3d63-4113-8be2-5e29da9d4608",
-      "eventDate": "2025-12-08",
-      "sport": "Girls Basketball",
       "levelLabel": "JV",
       "vsOrAt": "vs",
-      "opponentComplete": "West Branch Warriors",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "ba2e1c85-1ddb-43e4-9a75-766ac3d37d8c",
-      "eventDate": "2025-12-08",
-      "sport": "Boys Basketball",
-      "levelLabel": "8th Grade",
-      "vsOrAt": "@",
       "opponentComplete": "Boardman Spartans",
       "isCancelled": false,
       "isPostponed": false,
@@ -55,12 +16,12 @@
       "result": null
     },
     {
-      "eventId": "63bffad3-c7a0-4a34-931f-6f36ae5ada27",
-      "eventDate": "2025-12-08",
-      "sport": "Girls Basketball",
+      "eventId": "f31e5868-8eab-401f-a550-5a60b7f38c84",
+      "eventDate": "2025-12-09",
+      "sport": "Boys Basketball",
       "levelLabel": "Varsity",
       "vsOrAt": "vs",
-      "opponentComplete": "Youngstown East Golden Bears",
+      "opponentComplete": "Boardman Spartans",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -68,28 +29,5 @@
       "result": null
     }
   ],
-  "changed": [
-    {
-      "eventId": "04e0da4e-530d-455e-84e0-0c6c52b04140",
-      "eventDate": "2026-12-08",
-      "sport": "Boys Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Boardman Spartans",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": 41,
-      "opponentScore": 48,
-      "result": "Loss",
-      "fields": [
-        "result"
-      ],
-      "before": {
-        "result": null
-      },
-      "after": {
-        "result": "Loss"
-      }
-    }
-  ]
+  "changed": []
 }
