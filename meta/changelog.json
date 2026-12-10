@@ -1,56 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-14T18:23:30.757Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "cb85a889-e5d4-4aca-b0eb-aaf9a6274071",
-        "eventDate": "2026-08-10",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Ursuline Fighting Irish",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 1,
-        "opponentScore": 4,
-        "result": "Loss",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Loss"
-        }
-      },
-      {
-        "eventId": "e2c2f3e5-903a-434f-b5f9-02a4b01b1ba2",
-        "eventDate": "2026-08-13",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Liberty Leopards",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 4,
-        "opponentScore": 1,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-14T22:13:16.820Z",
     "added": [
       {
@@ -31442,5 +31391,38 @@
         }
       }
     ]
+  },
+  {
+    "generatedAt": "2026-12-10T12:17:02.711Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "31418c7f-ba75-4034-bc8f-1879cbe271a8",
+        "eventDate": "2025-12-09",
+        "sport": "Boys Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "vs",
+        "opponentComplete": "Boardman Spartans",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "f31e5868-8eab-401f-a550-5a60b7f38c84",
+        "eventDate": "2025-12-09",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Boardman Spartans",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": []
   }
 ]
