@@ -1108,10 +1108,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 56,
+    "opponentScore": 35,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "South Range High School",
+        "teamScore": 56,
+        "opponentScore": 35,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
