@@ -1,41 +1,5 @@
 [
   {
-    "eventId": "1387b295-a935-4a11-b53f-f64ecb2813e7",
-    "eventDate": "2025-12-10",
-    "season": "2025",
-    "seasonType": "Fall",
-    "sport": "Football",
-    "sportSlug": "football",
-    "gender": "Boys",
-    "levelSlug": "varsity",
-    "levelLabel": "Varsity",
-    "levelGroup": "varsity",
-    "teamSlug": "football-varsity",
-    "eventTime": "06:00 PM",
-    "homeOrAway": "Home",
-    "vsOrAt": "vs",
-    "opponent": "Embassy Football Banquet",
-    "opponentMascot": null,
-    "opponentComplete": "Embassy Football Banquet",
-    "opponentLogo": null,
-    "otherOpponents": [],
-    "cleanDate": "12/10",
-    "posterFile": "2025-12-10_football.jpg",
-    "postSlug": "2025-12-10_football",
-    "title": "Embassy Football Banquet",
-    "location": "Poland Seminary High School",
-    "eventType": "Game",
-    "isCancelled": false,
-    "isPostponed": false,
-    "isTimeTBD": false,
-    "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
-    "_time24": "18:00"
-  },
-  {
     "eventId": "fd45f521-d1ec-4456-a898-e82fa26b920b",
     "eventDate": "2025-12-11",
     "season": "2025-2026",
@@ -14860,10 +14824,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 56,
+    "opponentScore": 35,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "South Range High School",
+        "teamScore": 56,
+        "opponentScore": 35,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
