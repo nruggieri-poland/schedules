@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-11",
-    "cleanDate": "12/11",
-    "sport": "Swim & Dive",
-    "eventTime": "07:00 PM",
-    "vsOrAt": "@",
-    "homeOrAway": "Away",
-    "opponent": "Salem",
-    "opponentMascot": "Quakers",
-    "opponentComplete": "Salem Quakers",
-    "location": "Salem Community Center",
-    "postSlug": "2026-12-11_swim-dive",
-    "posterFile": "2026-12-11_swim-dive.jpg"
-  },
-  {
     "eventDate": "2026-12-12",
     "cleanDate": "12/12",
     "sport": "Girls Basketball",
@@ -250,5 +236,33 @@
     "location": "Campbell Memorial High School",
     "postSlug": "2026-12-29_boys-basketball",
     "posterFile": "2026-12-29_boys-basketball.jpg"
+  },
+  {
+    "eventDate": "2027-01-02",
+    "cleanDate": "01/02",
+    "sport": "Swim & Dive",
+    "eventTime": "08:30 AM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "New Years Classic Invite",
+    "opponentMascot": null,
+    "opponentComplete": "New Years Classic Invite",
+    "location": "YSU",
+    "postSlug": "2027-01-02_swim-dive",
+    "posterFile": "2027-01-02_swim-dive.jpg"
+  },
+  {
+    "eventDate": "2027-01-02",
+    "cleanDate": "01/02",
+    "sport": "Girls Wrestling",
+    "eventTime": "02:00 PM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "Fitch Girls Invitational",
+    "opponentMascot": null,
+    "opponentComplete": "Fitch Girls Invitational",
+    "location": "Austintown Fitch High School",
+    "postSlug": "2027-01-02_girls-wrestling",
+    "posterFile": "2027-01-02_girls-wrestling.jpg"
   }
 ]
