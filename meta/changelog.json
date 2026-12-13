@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-15T20:06:28.048Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "5c7c22b5-1ce9-4f44-b45f-1e3bedf06ef9",
-        "eventDate": "2026-08-15",
-        "sport": "Boys Soccer",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Marlington Dukes",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 0,
-        "opponentScore": 4,
-        "result": "Loss",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Loss"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-15T23:11:49.304Z",
     "added": [],
     "removed": [],
@@ -25094,5 +25065,34 @@
       }
     ],
     "changed": []
+  },
+  {
+    "generatedAt": "2026-12-13T02:33:16.929Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "eventId": "89bda499-3d21-40c8-bf60-72114eee0686",
+        "eventDate": "2026-12-12",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "United Way (vs Fitch)",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 63,
+        "opponentScore": 33,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      }
+    ]
   }
 ]

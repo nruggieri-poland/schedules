@@ -1,33 +1,29 @@
 {
-  "generatedAt": "2026-12-12T13:06:57.042Z",
+  "generatedAt": "2026-12-13T02:33:16.929Z",
   "added": [],
-  "removed": [
+  "removed": [],
+  "changed": [
     {
-      "eventId": "c7ea9fdd-173c-4911-8b53-3d941f648570",
-      "eventDate": "2025-12-11",
-      "sport": "Boys Basketball",
-      "levelLabel": "Freshman",
-      "vsOrAt": "vs",
-      "opponentComplete": "Mohawk High School",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "fd45f521-d1ec-4456-a898-e82fa26b920b",
-      "eventDate": "2025-12-11",
+      "eventId": "89bda499-3d21-40c8-bf60-72114eee0686",
+      "eventDate": "2026-12-12",
       "sport": "Girls Basketball",
       "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Hubbard Eagles",
+      "vsOrAt": "vs",
+      "opponentComplete": "United Way (vs Fitch)",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
+      "teamScore": 63,
+      "opponentScore": 33,
+      "result": "Win",
+      "fields": [
+        "result"
+      ],
+      "before": {
+        "result": null
+      },
+      "after": {
+        "result": "Win"
+      }
     }
-  ],
-  "changed": []
+  ]
 }

@@ -14867,10 +14867,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 63,
+    "opponentScore": 33,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Austintown Fitch High School",
+        "teamScore": 63,
+        "opponentScore": 33,
+        "result": "Win"
+      }
+    ],
     "_time24": "12:00"
   },
   {
