@@ -1,29 +1,46 @@
 {
-  "generatedAt": "2026-12-13T02:33:16.929Z",
+  "generatedAt": "2026-12-13T10:58:55.691Z",
   "added": [],
-  "removed": [],
-  "changed": [
+  "removed": [
     {
-      "eventId": "89bda499-3d21-40c8-bf60-72114eee0686",
-      "eventDate": "2026-12-12",
-      "sport": "Girls Basketball",
-      "levelLabel": "Varsity",
+      "eventId": "f6e7960f-cc53-478c-a343-f7bce8e4057c",
+      "eventDate": "2025-12-12",
+      "sport": "Boys Basketball",
+      "levelLabel": "JV",
       "vsOrAt": "vs",
-      "opponentComplete": "United Way (vs Fitch)",
+      "opponentComplete": "Hubbard Eagles",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": 63,
-      "opponentScore": 33,
-      "result": "Win",
-      "fields": [
-        "result"
-      ],
-      "before": {
-        "result": null
-      },
-      "after": {
-        "result": "Win"
-      }
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "bc98d35c-a7d4-402f-841b-859d66704574",
+      "eventDate": "2025-12-12",
+      "sport": "Swim & Dive",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Salem Quakers",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "584328f5-4b76-4b7d-b2ec-8149e42f6762",
+      "eventDate": "2025-12-12",
+      "sport": "Boys Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Hubbard Eagles",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
     }
-  ]
+  ],
+  "changed": []
 }
