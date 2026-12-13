@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-15T23:11:49.304Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "5c7c22b5-1ce9-4f44-b45f-1e3bedf06ef9",
-        "eventDate": "2026-08-15",
-        "sport": "Boys Soccer",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Marlington Dukes",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null,
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": "Loss"
-        },
-        "after": {
-          "result": null
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-15T23:35:06.246Z",
     "added": [],
     "removed": [],
@@ -25094,5 +25065,51 @@
         }
       }
     ]
+  },
+  {
+    "generatedAt": "2026-12-13T10:58:55.691Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "f6e7960f-cc53-478c-a343-f7bce8e4057c",
+        "eventDate": "2025-12-12",
+        "sport": "Boys Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "vs",
+        "opponentComplete": "Hubbard Eagles",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "bc98d35c-a7d4-402f-841b-859d66704574",
+        "eventDate": "2025-12-12",
+        "sport": "Swim & Dive",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Salem Quakers",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "584328f5-4b76-4b7d-b2ec-8149e42f6762",
+        "eventDate": "2025-12-12",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Hubbard Eagles",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": []
   }
 ]
