@@ -1,27 +1,14 @@
 {
-  "generatedAt": "2026-12-13T10:58:55.691Z",
+  "generatedAt": "2026-12-14T11:45:51.095Z",
   "added": [],
   "removed": [
     {
-      "eventId": "f6e7960f-cc53-478c-a343-f7bce8e4057c",
-      "eventDate": "2025-12-12",
-      "sport": "Boys Basketball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Hubbard Eagles",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "bc98d35c-a7d4-402f-841b-859d66704574",
-      "eventDate": "2025-12-12",
-      "sport": "Swim & Dive",
-      "levelLabel": "Varsity",
+      "eventId": "0d4fde99-f846-41d8-9497-3504c414726f",
+      "eventDate": "2025-12-13",
+      "sport": "Boys Wrestling",
+      "levelLabel": "Middle School",
       "vsOrAt": "@",
-      "opponentComplete": "Salem Quakers",
+      "opponentComplete": "Manchester Duals",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -29,12 +16,25 @@
       "result": null
     },
     {
-      "eventId": "584328f5-4b76-4b7d-b2ec-8149e42f6762",
-      "eventDate": "2025-12-12",
+      "eventId": "91c2f5a4-4316-4a18-9368-e76d7c4abb50",
+      "eventDate": "2025-12-13",
+      "sport": "Girls Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "UNITED WAY CLASSIC",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "310f5281-a415-4ffa-8f95-88eb945cbdfc",
+      "eventDate": "2025-12-13",
       "sport": "Boys Basketball",
       "levelLabel": "Varsity",
       "vsOrAt": "vs",
-      "opponentComplete": "Hubbard Eagles",
+      "opponentComplete": "Canfield Cardinals",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -42,5 +42,28 @@
       "result": null
     }
   ],
-  "changed": []
+  "changed": [
+    {
+      "eventId": "1d2369fe-7af9-4166-9677-69bb82073e4f",
+      "eventDate": "2026-12-12",
+      "sport": "Boys Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "United Way (vs Neshannock)",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": 64,
+      "opponentScore": 53,
+      "result": "Win",
+      "fields": [
+        "result"
+      ],
+      "before": {
+        "result": null
+      },
+      "after": {
+        "result": "Win"
+      }
+    }
+  ]
 }
