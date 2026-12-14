@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-13",
-    "cleanDate": "12/13",
-    "sport": "Cheerleading",
-    "eventTime": "TBA",
-    "vsOrAt": "vs",
-    "homeOrAway": "Home",
-    "opponent": "OASSA Cheerleading Championship",
-    "opponentMascot": null,
-    "opponentComplete": "OASSA Cheerleading Championship",
-    "location": "Poland Seminary High School",
-    "postSlug": "2026-12-13_cheerleading",
-    "posterFile": "2026-12-13_cheerleading.jpg"
-  },
-  {
     "eventDate": "2026-12-14",
     "cleanDate": "12/14",
     "sport": "Girls Basketball",
@@ -222,5 +208,19 @@
     "location": "Austintown Fitch High School",
     "postSlug": "2027-01-02_girls-wrestling",
     "posterFile": "2027-01-02_girls-wrestling.jpg"
+  },
+  {
+    "eventDate": "2027-01-04",
+    "cleanDate": "01/04",
+    "sport": "Girls Basketball",
+    "eventTime": "07:00 PM",
+    "vsOrAt": "vs",
+    "homeOrAway": "Home",
+    "opponent": "Girard",
+    "opponentMascot": "Indians",
+    "opponentComplete": "Girard Indians",
+    "location": "Poland Seminary High School",
+    "postSlug": "2027-01-04_girls-basketball",
+    "posterFile": "2027-01-04_girls-basketball.jpg"
   }
 ]
