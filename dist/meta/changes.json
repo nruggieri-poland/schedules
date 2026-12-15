@@ -1,40 +1,13 @@
 {
-  "generatedAt": "2026-12-14T11:45:51.095Z",
-  "added": [],
-  "removed": [
+  "generatedAt": "2026-12-15T08:16:27.282Z",
+  "added": [
     {
-      "eventId": "0d4fde99-f846-41d8-9497-3504c414726f",
-      "eventDate": "2025-12-13",
-      "sport": "Boys Wrestling",
+      "eventId": "05309792-3ce0-4908-a397-b1a575b70206",
+      "eventDate": "2027-04-26",
+      "sport": "Track & Field",
       "levelLabel": "Middle School",
       "vsOrAt": "@",
-      "opponentComplete": "Manchester Duals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "91c2f5a4-4316-4a18-9368-e76d7c4abb50",
-      "eventDate": "2025-12-13",
-      "sport": "Girls Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "UNITED WAY CLASSIC",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "310f5281-a415-4ffa-8f95-88eb945cbdfc",
-      "eventDate": "2025-12-13",
-      "sport": "Boys Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Canfield Cardinals",
+      "opponentComplete": "Boardman Spartans",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -42,18 +15,19 @@
       "result": null
     }
   ],
+  "removed": [],
   "changed": [
     {
-      "eventId": "1d2369fe-7af9-4166-9677-69bb82073e4f",
-      "eventDate": "2026-12-12",
-      "sport": "Boys Basketball",
+      "eventId": "147cda16-7b8f-4a2d-b5a6-0e4798973aa1",
+      "eventDate": "2026-12-14",
+      "sport": "Girls Basketball",
       "levelLabel": "Varsity",
       "vsOrAt": "vs",
-      "opponentComplete": "United Way (vs Neshannock)",
+      "opponentComplete": "Lakeview Bulldogs",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": 64,
-      "opponentScore": 53,
+      "teamScore": 59,
+      "opponentScore": 35,
       "result": "Win",
       "fields": [
         "result"
@@ -63,6 +37,50 @@
       },
       "after": {
         "result": "Win"
+      }
+    },
+    {
+      "eventId": "d1f94406-fafc-4d87-85a2-528695e23d77",
+      "eventDate": "2027-01-09",
+      "sport": "Boys Basketball",
+      "levelLabel": "JV",
+      "vsOrAt": "@",
+      "opponentComplete": "Springfield Tigers",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null,
+      "fields": [
+        "eventTime"
+      ],
+      "before": {
+        "eventTime": "10:30 AM"
+      },
+      "after": {
+        "eventTime": "12:00 PM"
+      }
+    },
+    {
+      "eventId": "a71fffe3-8a93-4a14-86f0-c942fda10882",
+      "eventDate": "2027-01-09",
+      "sport": "Boys Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Springfield Tigers",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null,
+      "fields": [
+        "eventTime"
+      ],
+      "before": {
+        "eventTime": "12:00 PM"
+      },
+      "after": {
+        "eventTime": "01:30 PM"
       }
     }
   ]

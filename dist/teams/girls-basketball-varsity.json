@@ -1122,10 +1122,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 59,
+    "opponentScore": 35,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Lakeview High School",
+        "teamScore": 59,
+        "opponentScore": 35,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {

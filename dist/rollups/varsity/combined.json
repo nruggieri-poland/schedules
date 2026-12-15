@@ -14881,10 +14881,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 59,
+    "opponentScore": 35,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Lakeview High School",
+        "teamScore": 59,
+        "opponentScore": 35,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -15619,7 +15626,7 @@
     "levelLabel": "Varsity",
     "levelGroup": "varsity",
     "teamSlug": "boys-basketball-varsity",
-    "eventTime": "12:00 PM",
+    "eventTime": "01:30 PM",
     "homeOrAway": "Away",
     "vsOrAt": "@",
     "opponent": "Springfield",
@@ -15641,7 +15648,7 @@
     "opponentScore": null,
     "result": null,
     "allResults": [],
-    "_time24": "12:00"
+    "_time24": "13:30"
   },
   {
     "eventId": "391cc664-efd0-413d-96a9-5d416f95fb91",
