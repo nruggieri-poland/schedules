@@ -1,13 +1,92 @@
 {
-  "generatedAt": "2026-12-15T08:16:27.282Z",
-  "added": [
+  "generatedAt": "2026-12-16T10:41:24.947Z",
+  "added": [],
+  "removed": [
     {
-      "eventId": "05309792-3ce0-4908-a397-b1a575b70206",
-      "eventDate": "2027-04-26",
-      "sport": "Track & Field",
-      "levelLabel": "Middle School",
+      "eventId": "9c98bc9d-1ea3-4f4c-8b3a-2a1c1b2c3113",
+      "eventDate": "2025-12-15",
+      "sport": "Girls Basketball",
+      "levelLabel": "7th Grade",
+      "vsOrAt": "vs",
+      "opponentComplete": "Girard Sr High School",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "b25686d8-0dd8-4569-ab4b-b2b18b0c0291",
+      "eventDate": "2025-12-15",
+      "sport": "Boys Basketball",
+      "levelLabel": "7th Grade",
       "vsOrAt": "@",
-      "opponentComplete": "Boardman Spartans",
+      "opponentComplete": "Girard Sr High School",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "8e03f45e-0b70-45b5-96f5-5b747a3aa805",
+      "eventDate": "2025-12-15",
+      "sport": "Boys Basketball",
+      "levelLabel": "Freshman",
+      "vsOrAt": "@",
+      "opponentComplete": "Girard Indians",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "44c968f1-88a1-4b2e-8b5b-614e8101f3d9",
+      "eventDate": "2025-12-15",
+      "sport": "Girls Basketball",
+      "levelLabel": "JV",
+      "vsOrAt": "vs",
+      "opponentComplete": "Girard Indians",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "b3b3d823-eafd-4fb9-a841-ca43f3f2538f",
+      "eventDate": "2025-12-15",
+      "sport": "Boys Basketball",
+      "levelLabel": "8th Grade",
+      "vsOrAt": "@",
+      "opponentComplete": "Girard Sr High School",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "986590a4-4d85-400a-bbb5-8061ed93c817",
+      "eventDate": "2025-12-15",
+      "sport": "Girls Basketball",
+      "levelLabel": "8th Grade",
+      "vsOrAt": "vs",
+      "opponentComplete": "Girard Sr High School",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "3742dcf3-1a43-4213-b584-bbe9b27861dc",
+      "eventDate": "2025-12-15",
+      "sport": "Girls Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Girard Indians",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -15,73 +94,5 @@
       "result": null
     }
   ],
-  "removed": [],
-  "changed": [
-    {
-      "eventId": "147cda16-7b8f-4a2d-b5a6-0e4798973aa1",
-      "eventDate": "2026-12-14",
-      "sport": "Girls Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Lakeview Bulldogs",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": 59,
-      "opponentScore": 35,
-      "result": "Win",
-      "fields": [
-        "result"
-      ],
-      "before": {
-        "result": null
-      },
-      "after": {
-        "result": "Win"
-      }
-    },
-    {
-      "eventId": "d1f94406-fafc-4d87-85a2-528695e23d77",
-      "eventDate": "2027-01-09",
-      "sport": "Boys Basketball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Springfield Tigers",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
-      "fields": [
-        "eventTime"
-      ],
-      "before": {
-        "eventTime": "10:30 AM"
-      },
-      "after": {
-        "eventTime": "12:00 PM"
-      }
-    },
-    {
-      "eventId": "a71fffe3-8a93-4a14-86f0-c942fda10882",
-      "eventDate": "2027-01-09",
-      "sport": "Boys Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Springfield Tigers",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
-      "fields": [
-        "eventTime"
-      ],
-      "before": {
-        "eventTime": "12:00 PM"
-      },
-      "after": {
-        "eventTime": "01:30 PM"
-      }
-    }
-  ]
+  "changed": []
 }
