@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-17T23:32:13.775Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "7551ab6f-6312-4033-b4a8-52d22d985e82",
-        "eventDate": "2026-08-17",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "vs",
-        "opponentComplete": "Niles Red Dragons",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 5,
-        "opponentScore": 0,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-18T02:00:22.494Z",
     "added": [],
     "removed": [],
@@ -25252,6 +25223,39 @@
         "sport": "Girls Basketball",
         "levelLabel": "Varsity",
         "vsOrAt": "vs",
+        "opponentComplete": "Girard Indians",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": []
+  },
+  {
+    "generatedAt": "2026-12-17T10:53:46.833Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "2440da86-410f-408e-a1a6-be10e6cd15c5",
+        "eventDate": "2025-12-16",
+        "sport": "Boys Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "@",
+        "opponentComplete": "Girard Indians",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "eeee2ec1-69f0-474c-ae57-433b812a3c5e",
+        "eventDate": "2025-12-16",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
         "opponentComplete": "Girard Indians",
         "isCancelled": false,
         "isPostponed": false,
