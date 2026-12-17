@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-16",
-    "cleanDate": "12/16",
-    "sport": "Swim & Dive",
-    "eventTime": "05:30 PM",
-    "vsOrAt": "@",
-    "homeOrAway": "Away",
-    "opponent": "Ursuline",
-    "opponentMascot": "Fighting Irish",
-    "opponentComplete": "Ursuline Fighting Irish",
-    "location": "YSU",
-    "postSlug": "2026-12-16_swim-dive",
-    "posterFile": "2026-12-16_swim-dive.jpg"
-  },
-  {
     "eventDate": "2026-12-17",
     "cleanDate": "12/17",
     "sport": "Girls Basketball",
@@ -208,5 +194,33 @@
     "location": "Girard Sr High School",
     "postSlug": "2027-01-05_boys-basketball",
     "posterFile": "2027-01-05_boys-basketball.jpg"
+  },
+  {
+    "eventDate": "2027-01-07",
+    "cleanDate": "01/07",
+    "sport": "Swim & Dive",
+    "eventTime": "05:30 PM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "Howland",
+    "opponentMascot": "Tigers",
+    "opponentComplete": "Howland Tigers",
+    "location": "YSU",
+    "postSlug": "2027-01-07_swim-dive",
+    "posterFile": "2027-01-07_swim-dive.jpg"
+  },
+  {
+    "eventDate": "2027-01-07",
+    "cleanDate": "01/07",
+    "sport": "Girls Basketball",
+    "eventTime": "06:15 PM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "Cardinal Mooney",
+    "opponentMascot": "Cardinals",
+    "opponentComplete": "Cardinal Mooney Cardinals",
+    "location": "Cardinal Mooney High School",
+    "postSlug": "2027-01-07_girls-basketball",
+    "posterFile": "2027-01-07_girls-basketball.jpg"
   }
 ]
