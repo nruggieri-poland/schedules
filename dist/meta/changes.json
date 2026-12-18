@@ -1,85 +1,51 @@
 {
-  "generatedAt": "2026-12-18T09:55:02.970Z",
+  "generatedAt": "2026-12-18T20:47:22.315Z",
   "added": [],
-  "removed": [
+  "removed": [],
+  "changed": [
     {
-      "eventId": "c4108dea-f5b1-477c-9b02-399a77812749",
-      "eventDate": "2025-12-17",
-      "sport": "Boys Basketball",
-      "levelLabel": "Freshman",
-      "vsOrAt": "@",
-      "opponentComplete": "Niles Red Dragons",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "bf651ae2-a777-4f2a-8576-53198d22770d",
-      "eventDate": "2025-12-17",
+      "eventId": "dfdb22c7-f99b-41c0-aee7-4e8395159e3a",
+      "eventDate": "2027-01-11",
       "sport": "Girls Basketball",
       "levelLabel": "7th Grade",
-      "vsOrAt": "vs",
-      "opponentComplete": "Niles Red Dragons",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "3c3d10f9-c4c9-4d87-a22c-b6c6a1b5362e",
-      "eventDate": "2025-12-17",
-      "sport": "Boys Basketball",
-      "levelLabel": "7th Grade",
       "vsOrAt": "@",
-      "opponentComplete": "Niles Red Dragons",
+      "opponentComplete": "Struthers Wildcats",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
       "opponentScore": null,
-      "result": null
+      "result": null,
+      "fields": [
+        "location"
+      ],
+      "before": {
+        "location": "STRUTHERS MIDDLE SCHOOL"
+      },
+      "after": {
+        "location": "Struthers High School"
+      }
     },
     {
-      "eventId": "43a735d6-3dd3-4fa5-84cd-6d7fa3e08189",
-      "eventDate": "2025-12-17",
-      "sport": "Swim & Dive",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Ursuline Fighting Irish",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "ecc1695c-6e46-48bd-b85d-3165a1c09578",
-      "eventDate": "2025-12-17",
-      "sport": "Boys Basketball",
-      "levelLabel": "8th Grade",
-      "vsOrAt": "@",
-      "opponentComplete": "Niles Red Dragons",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "c62a0fb0-fb00-445b-8002-3d0b30084694",
-      "eventDate": "2025-12-17",
+      "eventId": "34d08ea1-45bd-466b-942e-b4dcbdcfa178",
+      "eventDate": "2027-01-11",
       "sport": "Girls Basketball",
       "levelLabel": "8th Grade",
-      "vsOrAt": "vs",
-      "opponentComplete": "Niles Red Dragons",
+      "vsOrAt": "@",
+      "opponentComplete": "Struthers Wildcats",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
       "opponentScore": null,
-      "result": null
+      "result": null,
+      "fields": [
+        "location"
+      ],
+      "before": {
+        "location": "STRUTHERS MIDDLE SCHOOL"
+      },
+      "after": {
+        "location": "Struthers High School"
+      }
     }
-  ],
-  "changed": []
+  ]
 }

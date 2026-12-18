@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-18T14:23:09.697Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "f6bd18ee-5427-4ac3-a7c1-028c74605d43",
-        "eventDate": "2026-08-18",
-        "sport": "Boys Golf",
-        "levelLabel": "Varsity",
-        "vsOrAt": "vs",
-        "opponentComplete": "Niles Red Dragons",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 147,
-        "opponentScore": 188,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-18T19:09:38.374Z",
     "added": [],
     "removed": [],
@@ -25321,5 +25292,56 @@
       }
     ],
     "changed": []
+  },
+  {
+    "generatedAt": "2026-12-18T20:47:22.315Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "eventId": "dfdb22c7-f99b-41c0-aee7-4e8395159e3a",
+        "eventDate": "2027-01-11",
+        "sport": "Girls Basketball",
+        "levelLabel": "7th Grade",
+        "vsOrAt": "@",
+        "opponentComplete": "Struthers Wildcats",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null,
+        "fields": [
+          "location"
+        ],
+        "before": {
+          "location": "STRUTHERS MIDDLE SCHOOL"
+        },
+        "after": {
+          "location": "Struthers High School"
+        }
+      },
+      {
+        "eventId": "34d08ea1-45bd-466b-942e-b4dcbdcfa178",
+        "eventDate": "2027-01-11",
+        "sport": "Girls Basketball",
+        "levelLabel": "8th Grade",
+        "vsOrAt": "@",
+        "opponentComplete": "Struthers Wildcats",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null,
+        "fields": [
+          "location"
+        ],
+        "before": {
+          "location": "STRUTHERS MIDDLE SCHOOL"
+        },
+        "after": {
+          "location": "Struthers High School"
+        }
+      }
+    ]
   }
 ]
