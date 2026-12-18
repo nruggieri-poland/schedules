@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-17",
-    "cleanDate": "12/17",
-    "sport": "Girls Basketball",
-    "eventTime": "07:00 PM",
-    "vsOrAt": "vs",
-    "homeOrAway": "Home",
-    "opponent": "Niles",
-    "opponentMascot": "Red Dragons",
-    "opponentComplete": "Niles Red Dragons",
-    "location": "Poland Seminary High School",
-    "postSlug": "2026-12-17_girls-basketball",
-    "posterFile": "2026-12-17_girls-basketball.jpg"
-  },
-  {
     "eventDate": "2026-12-18",
     "cleanDate": "12/18",
     "sport": "Boys Basketball",
@@ -222,5 +208,19 @@
     "location": "Cardinal Mooney High School",
     "postSlug": "2027-01-07_girls-basketball",
     "posterFile": "2027-01-07_girls-basketball.jpg"
+  },
+  {
+    "eventDate": "2027-01-08",
+    "cleanDate": "01/08",
+    "sport": "Boys Basketball",
+    "eventTime": "07:00 PM",
+    "vsOrAt": "vs",
+    "homeOrAway": "Home",
+    "opponent": "Struthers",
+    "opponentMascot": "Wildcats",
+    "opponentComplete": "Struthers Wildcats",
+    "location": "Poland Seminary High School",
+    "postSlug": "2027-01-08_boys-basketball",
+    "posterFile": "2027-01-08_boys-basketball.jpg"
   }
 ]
