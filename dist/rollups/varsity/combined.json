@@ -14816,10 +14816,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 76,
+    "opponentScore": 67,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Lakeview High School",
+        "teamScore": 76,
+        "opponentScore": 67,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -14888,10 +14895,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 43,
+    "opponentScore": 30,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Niles McKinley High School",
+        "teamScore": 43,
+        "opponentScore": 30,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -14924,10 +14938,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 51,
+    "opponentScore": 62,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "Niles McKinley High School",
+        "teamScore": 51,
+        "opponentScore": 62,
+        "result": "Loss"
+      }
+    ],
     "_time24": "19:00"
   },
   {

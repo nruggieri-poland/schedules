@@ -1,50 +1,72 @@
 {
-  "generatedAt": "2026-12-18T20:47:22.315Z",
+  "generatedAt": "2026-12-19T01:23:44.332Z",
   "added": [],
   "removed": [],
   "changed": [
     {
-      "eventId": "dfdb22c7-f99b-41c0-aee7-4e8395159e3a",
-      "eventDate": "2027-01-11",
-      "sport": "Girls Basketball",
-      "levelLabel": "7th Grade",
+      "eventId": "a4339929-a53c-40c3-8c0c-be9a7730e0ff",
+      "eventDate": "2026-12-15",
+      "sport": "Boys Basketball",
+      "levelLabel": "Varsity",
       "vsOrAt": "@",
-      "opponentComplete": "Struthers Wildcats",
+      "opponentComplete": "Lakeview Bulldogs",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 76,
+      "opponentScore": 67,
+      "result": "Win",
       "fields": [
-        "location"
+        "result"
       ],
       "before": {
-        "location": "STRUTHERS MIDDLE SCHOOL"
+        "result": null
       },
       "after": {
-        "location": "Struthers High School"
+        "result": "Win"
       }
     },
     {
-      "eventId": "34d08ea1-45bd-466b-942e-b4dcbdcfa178",
-      "eventDate": "2027-01-11",
+      "eventId": "55a0789e-bc2c-415a-abcf-8f27330bdd25",
+      "eventDate": "2026-12-17",
       "sport": "Girls Basketball",
-      "levelLabel": "8th Grade",
-      "vsOrAt": "@",
-      "opponentComplete": "Struthers Wildcats",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Niles Red Dragons",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 43,
+      "opponentScore": 30,
+      "result": "Win",
       "fields": [
-        "location"
+        "result"
       ],
       "before": {
-        "location": "STRUTHERS MIDDLE SCHOOL"
+        "result": null
       },
       "after": {
-        "location": "Struthers High School"
+        "result": "Win"
+      }
+    },
+    {
+      "eventId": "3304a0d1-83a9-4fa9-88d2-9ecba515cc1f",
+      "eventDate": "2026-12-18",
+      "sport": "Boys Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Niles Red Dragons",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": 51,
+      "opponentScore": 62,
+      "result": "Loss",
+      "fields": [
+        "result"
+      ],
+      "before": {
+        "result": null
+      },
+      "after": {
+        "result": "Loss"
       }
     }
   ]
