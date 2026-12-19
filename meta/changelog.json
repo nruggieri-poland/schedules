@@ -1,56 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-18T19:09:38.374Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "4f8dcb4f-95bc-4ed2-ae05-5e8c9f9d7212",
-        "eventDate": "2026-09-21",
-        "sport": "Boys Soccer",
-        "levelLabel": "Varsity",
-        "vsOrAt": "vs",
-        "opponentComplete": "Niles Red Dragons",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null,
-        "fields": [
-          "eventTime"
-        ],
-        "before": {
-          "eventTime": "07:00 PM"
-        },
-        "after": {
-          "eventTime": "05:00 PM"
-        }
-      },
-      {
-        "eventId": "3dcc5406-b3ac-4964-a658-0720e0f5753b",
-        "eventDate": "2026-09-21",
-        "sport": "Girls Soccer",
-        "levelLabel": "Varsity",
-        "vsOrAt": "vs",
-        "opponentComplete": "Niles Red Dragons",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null,
-        "fields": [
-          "eventTime"
-        ],
-        "before": {
-          "eventTime": "05:00 PM"
-        },
-        "after": {
-          "eventTime": "07:00 PM"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-18T22:12:49.820Z",
     "added": [],
     "removed": [],
@@ -25340,6 +25289,79 @@
         },
         "after": {
           "location": "Struthers High School"
+        }
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-19T01:23:44.332Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "eventId": "a4339929-a53c-40c3-8c0c-be9a7730e0ff",
+        "eventDate": "2026-12-15",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Lakeview Bulldogs",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 76,
+        "opponentScore": 67,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "55a0789e-bc2c-415a-abcf-8f27330bdd25",
+        "eventDate": "2026-12-17",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Niles Red Dragons",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 43,
+        "opponentScore": 30,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "3304a0d1-83a9-4fa9-88d2-9ecba515cc1f",
+        "eventDate": "2026-12-18",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Niles Red Dragons",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 51,
+        "opponentScore": 62,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
         }
       }
     ]

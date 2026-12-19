@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-18",
-    "cleanDate": "12/18",
-    "sport": "Boys Basketball",
-    "eventTime": "07:00 PM",
-    "vsOrAt": "@",
-    "homeOrAway": "Away",
-    "opponent": "Niles",
-    "opponentMascot": "Red Dragons",
-    "opponentComplete": "Niles Red Dragons",
-    "location": "Niles McKinley High School",
-    "postSlug": "2026-12-18_boys-basketball",
-    "posterFile": "2026-12-18_boys-basketball.jpg"
-  },
-  {
     "eventDate": "2026-12-19",
     "cleanDate": "12/19",
     "sport": "Boys Wrestling",
@@ -222,5 +208,33 @@
     "location": "Poland Seminary High School",
     "postSlug": "2027-01-08_boys-basketball",
     "posterFile": "2027-01-08_boys-basketball.jpg"
+  },
+  {
+    "eventDate": "2027-01-09",
+    "cleanDate": "01/09",
+    "sport": "Boys Wrestling",
+    "eventTime": "09:00 AM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "Jackson Milton",
+    "opponentMascot": null,
+    "opponentComplete": "Jackson Milton",
+    "location": "Jackson-Milton High School",
+    "postSlug": "2027-01-09_boys-wrestling",
+    "posterFile": "2027-01-09_boys-wrestling.jpg"
+  },
+  {
+    "eventDate": "2027-01-09",
+    "cleanDate": "01/09",
+    "sport": "Boys Basketball",
+    "eventTime": "01:30 PM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "Springfield",
+    "opponentMascot": "Tigers",
+    "opponentComplete": "Springfield Tigers",
+    "location": "Springfield High School",
+    "postSlug": "2027-01-09_boys-basketball",
+    "posterFile": "2027-01-09_boys-basketball.jpg"
   }
 ]
