@@ -1,78 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-18T22:42:51.812Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "cb85a889-e5d4-4aca-b0eb-aaf9a6274071",
-        "eventDate": "2026-08-10",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Ursuline Fighting Irish",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 1,
-        "opponentScore": 4,
-        "result": "Loss",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Loss"
-        }
-      },
-      {
-        "eventId": "e2c2f3e5-903a-434f-b5f9-02a4b01b1ba2",
-        "eventDate": "2026-08-13",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Liberty Leopards",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 4,
-        "opponentScore": 1,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      },
-      {
-        "eventId": "7551ab6f-6312-4033-b4a8-52d22d985e82",
-        "eventDate": "2026-08-17",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "vs",
-        "opponentComplete": "Niles Red Dragons",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 5,
-        "opponentScore": 0,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-19T02:34:12.079Z",
     "added": [],
     "removed": [],
@@ -25758,6 +25685,541 @@
         },
         "after": {
           "result": null
+        }
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-19T09:25:14.979Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "c7803abc-2cac-4a07-9849-7963b956649e",
+        "eventDate": "2025-12-18",
+        "sport": "Boys Basketball",
+        "levelLabel": "7th Grade",
+        "vsOrAt": "@",
+        "opponentComplete": "Canfield High School",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "263ff5d1-a339-4016-b837-6b02f6c4a7ae",
+        "eventDate": "2025-12-18",
+        "sport": "Girls Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "@",
+        "opponentComplete": "South Range Raiders",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "be30ed0a-e71b-4d4a-b2a1-a87b385c19f0",
+        "eventDate": "2025-12-18",
+        "sport": "Boys Wrestling",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Brookfield Warriors",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "2ed4eb3c-75dc-4821-9c6d-9feb575cf446",
+        "eventDate": "2025-12-18",
+        "sport": "Boys Basketball",
+        "levelLabel": "8th Grade",
+        "vsOrAt": "@",
+        "opponentComplete": "Canfield High School",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "635206a1-fc8e-4430-a557-d7217b5940ca",
+        "eventDate": "2025-12-18",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "South Range Raiders",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": [
+      {
+        "eventId": "ad73135e-9436-4522-a25a-947245f0cf39",
+        "eventDate": "2026-08-17",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Howland Tigers",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 6,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "5a52d88a-ed64-48a2-8dd9-f16707c82a4b",
+        "eventDate": "2026-08-20",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Hubbard Eagles",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 6,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "01568123-b0ad-43b2-ad25-ab44100d3682",
+        "eventDate": "2026-08-24",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Niles Red Dragons",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 1,
+        "opponentScore": 5,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
+        }
+      },
+      {
+        "eventId": "83656ff5-8ff6-47d6-a327-b7f8b4c2c46b",
+        "eventDate": "2026-08-27",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Struthers Wildcats",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 13,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "aa2012fe-6c66-4a72-b9b9-a89a50ce91e6",
+        "eventDate": "2026-09-01",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Lakeview Bulldogs",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 6,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "abbc1975-f3b6-4965-93ed-7c5bba455ecc",
+        "eventDate": "2026-09-02",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 2,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "2a8411ed-242b-45b0-8111-4cd1303b4323",
+        "eventDate": "2026-09-10",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "South Range Raiders",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 9,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "b6d1bf28-ef0a-4380-8a4e-ffc624b48c56",
+        "eventDate": "2026-09-14",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Girard Indians",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 3,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "18e77d45-a840-48f9-b0e0-04871ac021f3",
+        "eventDate": "2026-09-17",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Hubbard Eagles",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 2,
+        "opponentScore": 1,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
+        }
+      },
+      {
+        "eventId": "3dcc5406-b3ac-4964-a658-0720e0f5753b",
+        "eventDate": "2026-09-21",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Niles Red Dragons",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 3,
+        "opponentScore": 6,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
+        }
+      },
+      {
+        "eventId": "66494a87-5981-4a9c-994e-c057fa32b962",
+        "eventDate": "2026-09-24",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Struthers Wildcats",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 13,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "c2dbd243-f169-47d1-935b-f7b1b900f32e",
+        "eventDate": "2026-09-26",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "West Branch Warriors",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 1,
+        "opponentScore": 3,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
+        }
+      },
+      {
+        "eventId": "c9cdbb4c-0ad0-4e03-a13e-22191694e612",
+        "eventDate": "2026-09-28",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Lakeview Bulldogs",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 5,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "ae328dea-c7c9-45d2-aafa-c6c18d84bf07",
+        "eventDate": "2026-10-01",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "St. Vincent-St. Mary Fighting Irish",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 3,
+        "opponentScore": 1,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "60cc655d-635a-4a9e-94e4-4ed980e8a996",
+        "eventDate": "2026-10-05",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "South Range Raiders",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 5,
+        "opponentScore": 1,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "739b6fa8-6e70-4fab-a37b-6d89eb5b4899",
+        "eventDate": "2026-10-07",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Girard Indians",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 6,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "493c93ea-e5c9-434d-902e-b5c4b5d67581",
+        "eventDate": "2026-10-17",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Boardman Spartans",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 5,
+        "opponentScore": 2,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "de4d9515-1a3c-467f-b6ab-d5c9bd98e93b",
+        "eventDate": "2026-10-22",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Shaw Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 12,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "899b2a6d-518e-4343-8327-0952f8747f30",
+        "eventDate": "2026-10-27",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Manchester Panthers",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 3,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "474af76f-bba7-4d29-a3ad-842b918f3528",
+        "eventDate": "2026-10-31",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Beachwood Bison",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 1,
+        "opponentScore": 0,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      },
+      {
+        "eventId": "2e24959a-33a5-48fa-8d33-04833e99c1a4",
+        "eventDate": "2026-11-03",
+        "sport": "Girls Soccer",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "West Branch Warriors",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 0,
+        "opponentScore": 4,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
         }
       }
     ]

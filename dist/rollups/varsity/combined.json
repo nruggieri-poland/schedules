@@ -1,77 +1,5 @@
 [
   {
-    "eventId": "be30ed0a-e71b-4d4a-b2a1-a87b385c19f0",
-    "eventDate": "2025-12-18",
-    "season": "2025-2026",
-    "seasonType": "Winter",
-    "sport": "Boys Wrestling",
-    "sportSlug": "boys-wrestling",
-    "gender": "Boys",
-    "levelSlug": "varsity",
-    "levelLabel": "Varsity",
-    "levelGroup": "varsity",
-    "teamSlug": "boys-wrestling-varsity",
-    "eventTime": "06:00 PM",
-    "homeOrAway": "Home",
-    "vsOrAt": "vs",
-    "opponent": "Brookfield",
-    "opponentMascot": "Warriors",
-    "opponentComplete": "Brookfield Warriors",
-    "opponentLogo": "brookfield-high-school-warriors",
-    "otherOpponents": [],
-    "cleanDate": "12/18",
-    "posterFile": "2025-12-18_boys-wrestling.jpg",
-    "postSlug": "2025-12-18_boys-wrestling",
-    "title": "Brookfield High School",
-    "location": "Poland Seminary High School",
-    "eventType": "Game",
-    "isCancelled": false,
-    "isPostponed": false,
-    "isTimeTBD": false,
-    "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
-    "_time24": "18:00"
-  },
-  {
-    "eventId": "635206a1-fc8e-4430-a557-d7217b5940ca",
-    "eventDate": "2025-12-18",
-    "season": "2025-2026",
-    "seasonType": "Winter",
-    "sport": "Girls Basketball",
-    "sportSlug": "girls-basketball",
-    "gender": "Girls",
-    "levelSlug": "varsity",
-    "levelLabel": "Varsity",
-    "levelGroup": "varsity",
-    "teamSlug": "girls-basketball-varsity",
-    "eventTime": "07:00 PM",
-    "homeOrAway": "Away",
-    "vsOrAt": "@",
-    "opponent": "South Range",
-    "opponentMascot": "Raiders",
-    "opponentComplete": "South Range Raiders",
-    "opponentLogo": "south-range-high-school-raiders",
-    "otherOpponents": [],
-    "cleanDate": "12/18",
-    "posterFile": "2025-12-18_girls-basketball.jpg",
-    "postSlug": "2025-12-18_girls-basketball",
-    "title": "South Range High School",
-    "location": "South Range High School",
-    "eventType": "Game",
-    "isCancelled": false,
-    "isPostponed": false,
-    "isTimeTBD": false,
-    "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
-    "_time24": "19:00"
-  },
-  {
     "eventId": "7dcd258c-30ea-4756-b9eb-1c1356113ce5",
     "eventDate": "2025-12-19",
     "season": "2025-2026",
@@ -9191,10 +9119,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 6,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Howland High School",
+        "teamScore": 6,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -9550,10 +9485,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 6,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Hubbard High School",
+        "teamScore": 6,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -9751,10 +9693,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 1,
+    "opponentScore": 5,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "Niles McKinley High School",
+        "teamScore": 1,
+        "opponentScore": 5,
+        "result": "Loss"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -10045,10 +9994,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 13,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Struthers High School",
+        "teamScore": 13,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -10490,10 +10446,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 6,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Lakeview High School",
+        "teamScore": 6,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -10612,10 +10575,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 2,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Canfield High School",
+        "teamScore": 2,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "18:00"
   },
   {
@@ -11079,10 +11049,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 9,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "South Range High School",
+        "teamScore": 9,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -11388,10 +11365,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 3,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Girard Sr High School",
+        "teamScore": 3,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "17:00"
   },
   {
@@ -11718,10 +11702,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 2,
+    "opponentScore": 1,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "Hubbard High School",
+        "teamScore": 2,
+        "opponentScore": 1,
+        "result": "Loss"
+      }
+    ],
     "_time24": "17:00"
   },
   {
@@ -11926,10 +11917,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 3,
+    "opponentScore": 6,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "Niles McKinley High School",
+        "teamScore": 3,
+        "opponentScore": 6,
+        "result": "Loss"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -12206,10 +12204,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 13,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Struthers High School",
+        "teamScore": 13,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "17:00"
   },
   {
@@ -12407,10 +12412,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 1,
+    "opponentScore": 3,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "West Branch High School",
+        "teamScore": 1,
+        "opponentScore": 3,
+        "result": "Loss"
+      }
+    ],
     "_time24": "11:30"
   },
   {
@@ -12529,10 +12541,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 5,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Lakeview High School",
+        "teamScore": 5,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -12687,10 +12706,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 3,
+    "opponentScore": 1,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "St. Vincent-St. Mary H.S.",
+        "teamScore": 3,
+        "opponentScore": 1,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -12802,10 +12828,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 5,
+    "opponentScore": 1,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "South Range High School",
+        "teamScore": 5,
+        "opponentScore": 1,
+        "result": "Win"
+      }
+    ],
     "_time24": "17:00"
   },
   {
@@ -12967,10 +13000,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": true,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 6,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Girard Sr High School",
+        "teamScore": 6,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "17:00"
   },
   {
@@ -13326,10 +13366,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 5,
+    "opponentScore": 2,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Boardman High School",
+        "teamScore": 5,
+        "opponentScore": 2,
+        "result": "Win"
+      }
+    ],
     "_time24": "12:30"
   },
   {
@@ -13448,10 +13495,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 12,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Shaw High School",
+        "teamScore": 12,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -13563,10 +13617,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 3,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Manchester High School",
+        "teamScore": 3,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -13764,10 +13825,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 1,
+    "opponentScore": 0,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Beachwood High School",
+        "teamScore": 1,
+        "opponentScore": 0,
+        "result": "Win"
+      }
+    ],
     "_time24": "14:00"
   },
   {
@@ -13800,10 +13868,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 0,
+    "opponentScore": 4,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "West Branch High School",
+        "teamScore": 0,
+        "opponentScore": 4,
+        "result": "Loss"
+      }
+    ],
     "_time24": "19:00"
   },
   {
@@ -14805,42 +14880,6 @@
     "_time24": "19:00"
   },
   {
-    "eventId": "24797a25-2e4f-45e1-8542-39a140b6e7ef",
-    "eventDate": "2026-12-19",
-    "season": "2026-2027",
-    "seasonType": "Winter",
-    "sport": "Boys Wrestling",
-    "sportSlug": "boys-wrestling",
-    "gender": "Boys",
-    "levelSlug": "varsity",
-    "levelLabel": "Varsity",
-    "levelGroup": "varsity",
-    "teamSlug": "boys-wrestling-varsity",
-    "eventTime": "09:00 AM",
-    "homeOrAway": "Away",
-    "vsOrAt": "@",
-    "opponent": "Hoppell",
-    "opponentMascot": null,
-    "opponentComplete": "Hoppell",
-    "opponentLogo": null,
-    "otherOpponents": [],
-    "cleanDate": "12/19",
-    "posterFile": "2026-12-19_boys-wrestling.jpg",
-    "postSlug": "2026-12-19_boys-wrestling",
-    "title": "Hoppell",
-    "location": "Beaver Local High School",
-    "eventType": "Game",
-    "isCancelled": false,
-    "isPostponed": false,
-    "isTimeTBD": false,
-    "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
-    "_time24": "09:00"
-  },
-  {
     "eventId": "7d6e8a8d-2955-41d7-bc3b-5205cf34a4cb",
     "eventDate": "2026-12-19",
     "season": "2026-2027",
@@ -14865,6 +14904,42 @@
     "postSlug": "2026-12-19_swim-dive",
     "title": "Jim Stacy Memorial 2026 HS Winter Championships-Divers only",
     "location": "Sprire Institute",
+    "eventType": "Game",
+    "isCancelled": false,
+    "isPostponed": false,
+    "isTimeTBD": false,
+    "conferenceGame": false,
+    "teamScore": null,
+    "opponentScore": null,
+    "result": null,
+    "allResults": [],
+    "_time24": "09:00"
+  },
+  {
+    "eventId": "24797a25-2e4f-45e1-8542-39a140b6e7ef",
+    "eventDate": "2026-12-19",
+    "season": "2026-2027",
+    "seasonType": "Winter",
+    "sport": "Boys Wrestling",
+    "sportSlug": "boys-wrestling",
+    "gender": "Boys",
+    "levelSlug": "varsity",
+    "levelLabel": "Varsity",
+    "levelGroup": "varsity",
+    "teamSlug": "boys-wrestling-varsity",
+    "eventTime": "09:00 AM",
+    "homeOrAway": "Away",
+    "vsOrAt": "@",
+    "opponent": "Hoppell",
+    "opponentMascot": null,
+    "opponentComplete": "Hoppell",
+    "opponentLogo": null,
+    "otherOpponents": [],
+    "cleanDate": "12/19",
+    "posterFile": "2026-12-19_boys-wrestling.jpg",
+    "postSlug": "2026-12-19_boys-wrestling",
+    "title": "Hoppell",
+    "location": "Beaver Local High School",
     "eventType": "Game",
     "isCancelled": false,
     "isPostponed": false,
