@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-19T02:34:12.079Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "eb029393-8b44-4e64-9d34-89a0b644a22f",
-        "eventDate": "2026-08-18",
-        "sport": "Boys Soccer",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Boardman Spartans",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 1,
-        "opponentScore": 0,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-19T04:10:36.337Z",
     "added": [],
     "removed": [
@@ -26223,5 +26194,38 @@
         }
       }
     ]
+  },
+  {
+    "generatedAt": "2026-12-20T09:05:42.046Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "0ff92e50-5e21-4b68-b24e-779f93910f11",
+        "eventDate": "2025-12-19",
+        "sport": "Boys Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "vs",
+        "opponentComplete": "South Range Raiders",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "7dcd258c-30ea-4756-b9eb-1c1356113ce5",
+        "eventDate": "2025-12-19",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Kindness Club",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": []
   }
 ]
