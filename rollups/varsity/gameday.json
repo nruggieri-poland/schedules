@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-20",
-    "cleanDate": "12/20",
-    "sport": "Girls Wrestling",
-    "eventTime": "10:00 AM",
-    "vsOrAt": "@",
-    "homeOrAway": "Away",
-    "opponent": "Hubbard Girls",
-    "opponentMascot": null,
-    "opponentComplete": "Hubbard Girls",
-    "location": "Hubbard High School",
-    "postSlug": "2026-12-20_girls-wrestling",
-    "posterFile": "2026-12-20_girls-wrestling.jpg"
-  },
-  {
     "eventDate": "2026-12-21",
     "cleanDate": "12/21",
     "sport": "Girls Basketball",
@@ -208,5 +194,33 @@
     "location": "Springfield High School",
     "postSlug": "2027-01-09_boys-basketball",
     "posterFile": "2027-01-09_boys-basketball.jpg"
+  },
+  {
+    "eventDate": "2027-01-11",
+    "cleanDate": "01/11",
+    "sport": "Swim & Dive",
+    "eventTime": "05:30 PM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "Canfield",
+    "opponentMascot": "Cardinals",
+    "opponentComplete": "Canfield Cardinals",
+    "location": "YSU",
+    "postSlug": "2027-01-11_swim-dive",
+    "posterFile": "2027-01-11_swim-dive.jpg"
+  },
+  {
+    "eventDate": "2027-01-11",
+    "cleanDate": "01/11",
+    "sport": "Girls Basketball",
+    "eventTime": "07:00 PM",
+    "vsOrAt": "@",
+    "homeOrAway": "Away",
+    "opponent": "Hubbard",
+    "opponentMascot": "Eagles",
+    "opponentComplete": "Hubbard Eagles",
+    "location": "Hubbard High School",
+    "postSlug": "2027-01-11_girls-basketball",
+    "posterFile": "2027-01-11_girls-basketball.jpg"
   }
 ]
