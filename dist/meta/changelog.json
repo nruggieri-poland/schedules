@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-19T17:54:17.195Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "ad73135e-9436-4522-a25a-947245f0cf39",
-        "eventDate": "2026-08-17",
-        "sport": "Girls Soccer",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Howland Tigers",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null,
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": "Win"
-        },
-        "after": {
-          "result": null
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-19T18:15:24.883Z",
     "added": [],
     "removed": [],
@@ -26180,6 +26151,26 @@
         "levelLabel": "Varsity",
         "vsOrAt": "@",
         "opponentComplete": "LaBrae Vikings",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": []
+  },
+  {
+    "generatedAt": "2026-12-22T12:26:32.474Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "43eaa0cf-1efb-4e0e-bcdd-8d675d4ff183",
+        "eventDate": "2025-12-21",
+        "sport": "Girls Wrestling",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Hubbard Eagles",
         "isCancelled": false,
         "isPostponed": false,
         "teamScore": null,
