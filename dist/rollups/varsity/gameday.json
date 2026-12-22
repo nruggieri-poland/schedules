@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-21",
-    "cleanDate": "12/21",
-    "sport": "Girls Basketball",
-    "eventTime": "06:15 PM",
-    "vsOrAt": "@",
-    "homeOrAway": "Away",
-    "opponent": "Crestview",
-    "opponentMascot": "Rebels",
-    "opponentComplete": "Crestview Rebels",
-    "location": "Crestview High School (Columbiana)",
-    "postSlug": "2026-12-21_girls-basketball",
-    "posterFile": "2026-12-21_girls-basketball.jpg"
-  },
-  {
     "eventDate": "2026-12-22",
     "cleanDate": "12/22",
     "sport": "Boys Basketball",
@@ -222,5 +208,19 @@
     "location": "Hubbard High School",
     "postSlug": "2027-01-11_girls-basketball",
     "posterFile": "2027-01-11_girls-basketball.jpg"
+  },
+  {
+    "eventDate": "2027-01-12",
+    "cleanDate": "01/12",
+    "sport": "Boys Basketball",
+    "eventTime": "07:00 PM",
+    "vsOrAt": "vs",
+    "homeOrAway": "Home",
+    "opponent": "Hubbard",
+    "opponentMascot": "Eagles",
+    "opponentComplete": "Hubbard Eagles",
+    "location": "Poland Seminary High School",
+    "postSlug": "2027-01-12_boys-basketball",
+    "posterFile": "2027-01-12_boys-basketball.jpg"
   }
 ]
