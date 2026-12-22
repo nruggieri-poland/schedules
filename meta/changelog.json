@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-19T18:15:24.883Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "ad73135e-9436-4522-a25a-947245f0cf39",
-        "eventDate": "2026-08-17",
-        "sport": "Girls Soccer",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Howland Tigers",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 6,
-        "opponentScore": 0,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-19T21:41:33.682Z",
     "added": [],
     "removed": [],
@@ -26171,6 +26142,222 @@
         "levelLabel": "Varsity",
         "vsOrAt": "@",
         "opponentComplete": "Hubbard Eagles",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": []
+  },
+  {
+    "generatedAt": "2026-12-22T17:50:16.659Z",
+    "added": [
+      {
+        "eventId": "47180e06-4d8c-4f1d-a803-947a6a016b1b",
+        "eventDate": "2027-04-05",
+        "sport": "Track & Field",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "NE8 Relays",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "361e384c-ccab-43ad-a9f8-210a9ed83269",
+        "eventDate": "2027-04-08",
+        "sport": "Track & Field",
+        "levelLabel": "Middle School",
+        "vsOrAt": "@",
+        "opponentComplete": "Girard Invitational",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "2dc00726-0fe8-4c71-b094-86d6172dd22e",
+        "eventDate": "2027-04-12",
+        "sport": "Track & Field",
+        "levelLabel": "Middle School",
+        "vsOrAt": "vs",
+        "opponentComplete": "Niles",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "3b8a3497-ece5-43dd-9b32-9501d05ba0c6",
+        "eventDate": "2027-04-13",
+        "sport": "Track & Field",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Hubbard",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "54a98e10-ba96-4986-9922-41281cbc30c0",
+        "eventDate": "2027-04-17",
+        "sport": "Track & Field",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Boardman Invitational",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "02dfff75-8f57-4c30-a690-0733ad7c2071",
+        "eventDate": "2027-04-19",
+        "sport": "Track & Field",
+        "levelLabel": "Middle School",
+        "vsOrAt": "@",
+        "opponentComplete": "Boardman",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "f923966b-9fd2-4d4a-b263-dfaf5ea63940",
+        "eventDate": "2027-04-20",
+        "sport": "Track & Field",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Girard",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "29e3f8b9-7e21-4203-b93e-f8584e6965de",
+        "eventDate": "2027-04-21",
+        "sport": "Track & Field",
+        "levelLabel": "Middle School",
+        "vsOrAt": "vs",
+        "opponentComplete": "Hubbard",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "3c084f98-8fc1-4e84-b8b2-6cddd73aa501",
+        "eventDate": "2027-04-24",
+        "sport": "Track & Field",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "John Jeren Invitational",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "692665a5-b7f3-4989-aef2-0498eeececb6",
+        "eventDate": "2027-04-26",
+        "sport": "Track & Field",
+        "levelLabel": "Middle School",
+        "vsOrAt": "@",
+        "opponentComplete": "JH Mahoning County Meet",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "0e4e414f-f1cb-4bb2-aa38-de0c3441b5e8",
+        "eventDate": "2027-04-28",
+        "sport": "Track & Field",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "South Range Invitational",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "b23887a9-7251-4d63-b0c5-7f740c6a88c6",
+        "eventDate": "2027-05-04",
+        "sport": "Track & Field",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Mahoning County Championship",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "fa5c0d28-4ea0-420c-b1af-b7c1bceed314",
+        "eventDate": "2027-05-05",
+        "sport": "Track & Field",
+        "levelLabel": "Middle School",
+        "vsOrAt": "@",
+        "opponentComplete": "NE8 Conference Championship",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "2161cd15-c04e-467f-83c7-2db76aac1a87",
+        "eventDate": "2027-05-06",
+        "sport": "Track & Field",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Valley Christian (Senior Night)",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "99b0080d-32a2-43a2-b460-d3d0b3825a51",
+        "eventDate": "2027-05-11",
+        "sport": "Track & Field",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "NE8 Conference Championship",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "removed": [
+      {
+        "eventId": "05309792-3ce0-4908-a397-b1a575b70206",
+        "eventDate": "2027-04-26",
+        "sport": "Track & Field",
+        "levelLabel": "Middle School",
+        "vsOrAt": "@",
+        "opponentComplete": "Boardman Spartans",
         "isCancelled": false,
         "isPostponed": false,
         "teamScore": null,
