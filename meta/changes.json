@@ -1,81 +1,19 @@
 {
-  "generatedAt": "2026-12-23T11:31:19.237Z",
+  "generatedAt": "2026-12-23T17:43:35.773Z",
   "added": [],
-  "removed": [
-    {
-      "eventId": "be691942-d646-4b9e-bc52-f9e79c95b53d",
-      "eventDate": "2025-12-22",
-      "sport": "Swim & Dive",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Howland Tigers",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "86a6c1c6-4a80-4507-926c-691ddbc515a2",
-      "eventDate": "2025-12-22",
-      "sport": "Girls Basketball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Canfield Cardinals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "d7af018f-411a-45bf-af5e-13a2c405d60c",
-      "eventDate": "2025-12-22",
-      "sport": "Girls Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Canfield Cardinals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    }
-  ],
+  "removed": [],
   "changed": [
     {
-      "eventId": "e016f556-7505-4171-89ab-54fff4a5ebbe",
-      "eventDate": "2026-12-21",
-      "sport": "Girls Basketball",
+      "eventId": "8f670fe2-14fb-4296-bd69-85b9bb2765e8",
+      "eventDate": "2026-11-06",
+      "sport": "Football",
       "levelLabel": "Varsity",
       "vsOrAt": "@",
-      "opponentComplete": "Crestview Rebels",
+      "opponentComplete": "West Branch Warriors",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": 31,
-      "opponentScore": 46,
-      "result": "Loss",
-      "fields": [
-        "result"
-      ],
-      "before": {
-        "result": null
-      },
-      "after": {
-        "result": "Loss"
-      }
-    },
-    {
-      "eventId": "590e4ffa-9a1b-4d9b-a263-16c512b05302",
-      "eventDate": "2026-12-22",
-      "sport": "Boys Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Canfield Cardinals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": 31,
-      "opponentScore": 64,
+      "teamScore": 21,
+      "opponentScore": 28,
       "result": "Loss",
       "fields": [
         "result"
