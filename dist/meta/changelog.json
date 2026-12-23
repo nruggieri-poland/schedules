@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-19T21:41:33.682Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "38b424c4-7263-4314-90c2-c69aaa139682",
-        "eventDate": "2026-08-19",
-        "sport": "Girls Tennis",
-        "levelLabel": "Varsity",
-        "vsOrAt": "vs",
-        "opponentComplete": "Girard Indians",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": 4,
-        "opponentScore": 1,
-        "result": "Win",
-        "fields": [
-          "result"
-        ],
-        "before": {
-          "result": null
-        },
-        "after": {
-          "result": "Win"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-20T04:20:28.572Z",
     "added": [],
     "removed": [
@@ -26366,5 +26337,96 @@
       }
     ],
     "changed": []
+  },
+  {
+    "generatedAt": "2026-12-23T11:31:19.237Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "be691942-d646-4b9e-bc52-f9e79c95b53d",
+        "eventDate": "2025-12-22",
+        "sport": "Swim & Dive",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Howland Tigers",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "86a6c1c6-4a80-4507-926c-691ddbc515a2",
+        "eventDate": "2025-12-22",
+        "sport": "Girls Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "vs",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "d7af018f-411a-45bf-af5e-13a2c405d60c",
+        "eventDate": "2025-12-22",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": [
+      {
+        "eventId": "e016f556-7505-4171-89ab-54fff4a5ebbe",
+        "eventDate": "2026-12-21",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Crestview Rebels",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 31,
+        "opponentScore": 46,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
+        }
+      },
+      {
+        "eventId": "590e4ffa-9a1b-4d9b-a263-16c512b05302",
+        "eventDate": "2026-12-22",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 31,
+        "opponentScore": 64,
+        "result": "Loss",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Loss"
+        }
+      }
+    ]
   }
 ]

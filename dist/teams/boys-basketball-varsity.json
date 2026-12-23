@@ -1144,10 +1144,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 31,
+    "opponentScore": 64,
+    "result": "Loss",
+    "allResults": [
+      {
+        "opponentName": "Canfield High School",
+        "teamScore": 31,
+        "opponentScore": 64,
+        "result": "Loss"
+      }
+    ],
     "_time24": "19:00"
   },
   {
