@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-22",
-    "cleanDate": "12/22",
-    "sport": "Boys Basketball",
-    "eventTime": "07:00 PM",
-    "vsOrAt": "vs",
-    "homeOrAway": "Home",
-    "opponent": "Canfield",
-    "opponentMascot": "Cardinals",
-    "opponentComplete": "Canfield Cardinals",
-    "location": "Poland Seminary High School",
-    "postSlug": "2026-12-22_boys-basketball",
-    "posterFile": "2026-12-22_boys-basketball.jpg"
-  },
-  {
     "eventDate": "2026-12-27",
     "cleanDate": "12/27",
     "sport": "Girls Wrestling",
@@ -222,5 +208,19 @@
     "location": "Poland Seminary High School",
     "postSlug": "2027-01-12_boys-basketball",
     "posterFile": "2027-01-12_boys-basketball.jpg"
+  },
+  {
+    "eventDate": "2027-01-13",
+    "cleanDate": "01/13",
+    "sport": "Boys Wrestling",
+    "eventTime": "06:00 PM",
+    "vsOrAt": "vs",
+    "homeOrAway": "Home",
+    "opponent": "Senior Night",
+    "opponentMascot": null,
+    "opponentComplete": "Senior Night",
+    "location": "Poland Seminary High School",
+    "postSlug": "2027-01-13_boys-wrestling",
+    "posterFile": "2027-01-13_boys-wrestling.jpg"
   }
 ]
