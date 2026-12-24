@@ -1,29 +1,33 @@
 {
-  "generatedAt": "2026-12-23T17:43:35.773Z",
+  "generatedAt": "2026-12-24T11:41:53.700Z",
   "added": [],
-  "removed": [],
-  "changed": [
+  "removed": [
     {
-      "eventId": "8f670fe2-14fb-4296-bd69-85b9bb2765e8",
-      "eventDate": "2026-11-06",
-      "sport": "Football",
-      "levelLabel": "Varsity",
+      "eventId": "ef66c547-7af0-49d0-bb3d-268741a5af9b",
+      "eventDate": "2025-12-23",
+      "sport": "Boys Basketball",
+      "levelLabel": "JV",
       "vsOrAt": "@",
-      "opponentComplete": "West Branch Warriors",
+      "opponentComplete": "Salem Quakers",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": 21,
-      "opponentScore": 28,
-      "result": "Loss",
-      "fields": [
-        "result"
-      ],
-      "before": {
-        "result": null
-      },
-      "after": {
-        "result": "Loss"
-      }
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "caa9462a-4b21-43f9-8e3c-55ef0ae67863",
+      "eventDate": "2025-12-23",
+      "sport": "Boys Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Salem Quakers",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
     }
-  ]
+  ],
+  "changed": []
 }
