@@ -1,77 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-21T04:46:09.301Z",
-    "added": [],
-    "removed": [
-      {
-        "eventId": "6e3592e4-fd80-4087-8556-baa4e2e1915a",
-        "eventDate": "2025-08-20",
-        "sport": "Football",
-        "levelLabel": "7th Grade",
-        "vsOrAt": "vs",
-        "opponentComplete": "Salem Quakers",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      },
-      {
-        "eventId": "83f8d12c-b6a9-4836-a6b1-2a600a476de2",
-        "eventDate": "2025-08-20",
-        "sport": "Volleyball",
-        "levelLabel": "7th Grade",
-        "vsOrAt": "@",
-        "opponentComplete": "South Range Raiders",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      },
-      {
-        "eventId": "a590469b-e810-42c6-ab7f-c69550761099",
-        "eventDate": "2025-08-20",
-        "sport": "Football",
-        "levelLabel": "8th Grade",
-        "vsOrAt": "vs",
-        "opponentComplete": "Salem Quakers",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      },
-      {
-        "eventId": "6ff36af2-729f-4491-acb8-65e8256727e3",
-        "eventDate": "2025-08-20",
-        "sport": "Volleyball",
-        "levelLabel": "8th Grade",
-        "vsOrAt": "@",
-        "opponentComplete": "South Range Raiders",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      },
-      {
-        "eventId": "d10fa2b2-c065-4ec8-a367-6a6be0543003",
-        "eventDate": "2025-08-20",
-        "sport": "Football",
-        "levelLabel": "Freshman",
-        "vsOrAt": "vs",
-        "opponentComplete": "Salem Quakers",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      }
-    ],
-    "changed": []
-  },
-  {
     "generatedAt": "2026-08-21T11:15:06.122Z",
     "added": [
       {
@@ -26367,5 +26295,48 @@
       }
     ],
     "changed": []
+  },
+  {
+    "generatedAt": "2026-12-28T12:57:16.762Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "0816a791-4621-4ce7-a5f5-a2217abb1f05",
+        "eventDate": "2025-12-27",
+        "sport": "Boys Wrestling",
+        "levelLabel": "Middle School",
+        "vsOrAt": "vs",
+        "opponentComplete": "Youth Wrestling Duals",
+        "isCancelled": true,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": [
+      {
+        "eventId": "548adffd-f18d-4699-904e-3c36971825a5",
+        "eventDate": "2026-12-28",
+        "sport": "Girls Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "vs",
+        "opponentComplete": "Springfield Tigers",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null,
+        "fields": [
+          "eventTime"
+        ],
+        "before": {
+          "eventTime": "07:00 PM"
+        },
+        "after": {
+          "eventTime": "06:00 PM"
+        }
+      }
+    ]
   }
 ]
