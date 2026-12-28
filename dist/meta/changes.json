@@ -1,33 +1,43 @@
 {
-  "generatedAt": "2026-12-24T11:41:53.700Z",
+  "generatedAt": "2026-12-28T12:57:16.762Z",
   "added": [],
   "removed": [
     {
-      "eventId": "ef66c547-7af0-49d0-bb3d-268741a5af9b",
-      "eventDate": "2025-12-23",
-      "sport": "Boys Basketball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Salem Quakers",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "caa9462a-4b21-43f9-8e3c-55ef0ae67863",
-      "eventDate": "2025-12-23",
-      "sport": "Boys Basketball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Salem Quakers",
-      "isCancelled": false,
+      "eventId": "0816a791-4621-4ce7-a5f5-a2217abb1f05",
+      "eventDate": "2025-12-27",
+      "sport": "Boys Wrestling",
+      "levelLabel": "Middle School",
+      "vsOrAt": "vs",
+      "opponentComplete": "Youth Wrestling Duals",
+      "isCancelled": true,
       "isPostponed": false,
       "teamScore": null,
       "opponentScore": null,
       "result": null
     }
   ],
-  "changed": []
+  "changed": [
+    {
+      "eventId": "548adffd-f18d-4699-904e-3c36971825a5",
+      "eventDate": "2026-12-28",
+      "sport": "Girls Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Springfield Tigers",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null,
+      "fields": [
+        "eventTime"
+      ],
+      "before": {
+        "eventTime": "07:00 PM"
+      },
+      "after": {
+        "eventTime": "06:00 PM"
+      }
+    }
+  ]
 }
