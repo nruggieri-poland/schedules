@@ -1,34 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-21T15:32:25.331Z",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "eventId": "97b26edd-f3b0-4a4e-9dee-ad29d173038f",
-        "eventDate": "2026-08-22",
-        "sport": "Girls Soccer",
-        "levelLabel": "JV",
-        "vsOrAt": "@",
-        "opponentComplete": "Boardman Spartans",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null,
-        "fields": [
-          "eventTime"
-        ],
-        "before": {
-          "eventTime": "03:00 PM"
-        },
-        "after": {
-          "eventTime": "03:30 PM"
-        }
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-08-22T04:09:28.351Z",
     "added": [],
     "removed": [
@@ -21378,5 +21349,25 @@
         }
       }
     ]
+  },
+  {
+    "generatedAt": "2026-12-29T05:25:18.414Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "0d799c01-6634-428d-8d50-ff80117da390",
+        "eventDate": "2025-12-28",
+        "sport": "Girls Wrestling",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "East Liverpool Tournament",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
+    "changed": []
   }
 ]
