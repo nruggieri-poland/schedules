@@ -1,321 +1,7 @@
 {
-  "generatedAt": "2026-12-28T21:20:52.077Z",
-  "added": [
-    {
-      "eventId": "0830d46d-a2bf-48e2-878b-1ad955f0216a",
-      "eventDate": "2027-08-17",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Champion Golden Flashes",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "d6f7a35e-d0ee-400b-b52d-8649d6b1f19f",
-      "eventDate": "2027-08-17",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Champion Golden Flashes",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "5ed149f3-c309-4901-8a79-c16d3c5a63a5",
-      "eventDate": "2027-08-19",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Springfield Local",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "7bc113e9-c5d9-4be0-abdd-370a7932d832",
-      "eventDate": "2027-08-24",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Niles Red Dragons",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "f2959235-ca5a-4299-bd5c-a9f80e1c8053",
-      "eventDate": "2027-08-26",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "South Range Raiders",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "b1316753-4ff5-4ff3-ab4b-bdea4b6db279",
-      "eventDate": "2027-08-31",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Lakeview Bulldogs",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "1b2932cd-fa05-41fa-8463-5ef5ed6d13a7",
-      "eventDate": "2027-09-02",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Girard Indians",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "1f98cd3d-0016-4707-9a43-f3cf15c8c644",
-      "eventDate": "2027-09-07",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Hubbard Eagles",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "aa87b8c5-e413-49fc-9e3a-27bb9d64d38f",
-      "eventDate": "2027-09-09",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Salem Quakers",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "2c06a943-3006-4bbd-924e-608984ade53a",
-      "eventDate": "2027-09-14",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Struthers Wildcats",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "2ef375ec-3f37-4ab5-a8d7-9b0284bef802",
-      "eventDate": "2027-09-16",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Niles Red Dragons",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "ae55f065-3124-4e0a-9400-c279f16bbc5c",
-      "eventDate": "2027-09-21",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "South Range Raiders",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "885f21bd-883b-4acf-836b-30dd5fdabe28",
-      "eventDate": "2027-09-22",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Cardinal Mooney Cardinals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "7f10eb10-8eff-4353-8885-39fa05a329e3",
-      "eventDate": "2027-09-23",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Lakeview Bulldogs",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "16ce2cc1-1e74-4057-990d-ec4c3ee4cbf7",
-      "eventDate": "2027-09-27",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "United Golden Eagles",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "5505f828-28fa-499b-8b8c-7b89b5750e9e",
-      "eventDate": "2027-09-28",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Girard Indians",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "4cffa924-d8a5-4e1a-96e9-99d91c04ce56",
-      "eventDate": "2027-09-30",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Hubbard Eagles",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "4b41eb31-bb9a-4d7f-aa9b-f1744eb6bca0",
-      "eventDate": "2027-10-04",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Lowellville Rockets",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "07ccb138-6332-4bf7-a2aa-7e99a81d4771",
-      "eventDate": "2027-10-05",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Salem Quakers",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "ad6cf142-cb49-4fe2-aced-0111f3971888",
-      "eventDate": "2027-10-07",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Struthers Wildcats",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "120cab59-7ec0-4dae-8f41-bc44c33ecfd0",
-      "eventDate": "2027-10-11",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Boardman Spartans",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "08ed7659-4100-4125-8e32-db3540b887c3",
-      "eventDate": "2027-10-13",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "vs",
-      "opponentComplete": "Jackson-Milton Bluejays",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "5bae325c-c3ad-43f9-a6c9-ac21bcd9cb1c",
-      "eventDate": "2027-10-14",
-      "sport": "Volleyball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Canfield Cardinals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    }
-  ],
-  "removed": [
-    {
-      "eventId": "2faeb3b4-5ba3-4896-ab1b-5405820f0eac",
-      "eventDate": "2027-01-07",
-      "sport": "Girls Basketball",
-      "levelLabel": "JV",
-      "vsOrAt": "@",
-      "opponentComplete": "Cardinal Mooney Cardinals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    }
-  ],
+  "generatedAt": "2026-12-29T03:53:32.276Z",
+  "added": [],
+  "removed": [],
   "changed": [
     {
       "eventId": "ad73135e-9436-4522-a25a-947245f0cf39",
@@ -326,17 +12,17 @@
       "opponentComplete": "Howland Tigers",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 6,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -348,17 +34,17 @@
       "opponentComplete": "Hubbard Eagles",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 6,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -370,17 +56,17 @@
       "opponentComplete": "Niles Red Dragons",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 1,
+      "opponentScore": 5,
+      "result": "Loss",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Loss"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Loss"
       }
     },
     {
@@ -392,17 +78,17 @@
       "opponentComplete": "Struthers Wildcats",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 13,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -414,17 +100,17 @@
       "opponentComplete": "Lakeview Bulldogs",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 6,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -436,17 +122,17 @@
       "opponentComplete": "Canfield Cardinals",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 2,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -458,17 +144,17 @@
       "opponentComplete": "South Range Raiders",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 9,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -480,17 +166,17 @@
       "opponentComplete": "Girard Indians",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 3,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -502,17 +188,17 @@
       "opponentComplete": "Hubbard Eagles",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 2,
+      "opponentScore": 1,
+      "result": "Loss",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Loss"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Loss"
       }
     },
     {
@@ -524,17 +210,17 @@
       "opponentComplete": "Niles Red Dragons",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 3,
+      "opponentScore": 6,
+      "result": "Loss",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Loss"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Loss"
       }
     },
     {
@@ -546,17 +232,17 @@
       "opponentComplete": "Struthers Wildcats",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 13,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -568,17 +254,17 @@
       "opponentComplete": "West Branch Warriors",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 1,
+      "opponentScore": 3,
+      "result": "Loss",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Loss"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Loss"
       }
     },
     {
@@ -590,17 +276,17 @@
       "opponentComplete": "Lakeview Bulldogs",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 5,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -612,17 +298,17 @@
       "opponentComplete": "St. Vincent-St. Mary Fighting Irish",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 3,
+      "opponentScore": 1,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -634,17 +320,17 @@
       "opponentComplete": "South Range Raiders",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 5,
+      "opponentScore": 1,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -656,17 +342,17 @@
       "opponentComplete": "Girard Indians",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 6,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -678,17 +364,17 @@
       "opponentComplete": "Boardman Spartans",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 5,
+      "opponentScore": 2,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -700,17 +386,17 @@
       "opponentComplete": "Shaw Cardinals",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 12,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -722,17 +408,17 @@
       "opponentComplete": "Manchester Panthers",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 3,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -744,17 +430,17 @@
       "opponentComplete": "Beachwood Bison",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 1,
+      "opponentScore": 0,
+      "result": "Win",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Win"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Win"
       }
     },
     {
@@ -766,39 +452,39 @@
       "opponentComplete": "West Branch Warriors",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 0,
+      "opponentScore": 4,
+      "result": "Loss",
       "fields": [
         "result"
       ],
       "before": {
-        "result": "Loss"
+        "result": null
       },
       "after": {
-        "result": null
+        "result": "Loss"
       }
     },
     {
-      "eventId": "77f15d21-8f75-42b0-a0fa-5ed42cfe9710",
-      "eventDate": "2027-01-07",
+      "eventId": "548adffd-f18d-4699-904e-3c36971825a5",
+      "eventDate": "2026-12-28",
       "sport": "Girls Basketball",
       "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Cardinal Mooney Cardinals",
+      "vsOrAt": "vs",
+      "opponentComplete": "Springfield Tigers",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null,
+      "teamScore": 57,
+      "opponentScore": 18,
+      "result": "Win",
       "fields": [
-        "eventTime"
+        "result"
       ],
       "before": {
-        "eventTime": "06:15 PM"
+        "result": null
       },
       "after": {
-        "eventTime": "05:30 PM"
+        "result": "Win"
       }
     }
   ]
