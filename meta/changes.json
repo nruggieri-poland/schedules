@@ -1,14 +1,104 @@
 {
-  "generatedAt": "2026-12-29T05:25:18.414Z",
-  "added": [],
-  "removed": [
+  "generatedAt": "2026-12-29T13:48:23.031Z",
+  "added": [
     {
-      "eventId": "0d799c01-6634-428d-8d50-ff80117da390",
-      "eventDate": "2025-12-28",
-      "sport": "Girls Wrestling",
+      "eventId": "32195b1e-9fba-4fbe-9892-c35f335f1da8",
+      "eventDate": "2027-08-17",
+      "sport": "Volleyball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Champion Golden Flashes",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "47c50b04-cdfc-41bb-9c0f-d6dc5ebf1468",
+      "eventDate": "2027-08-19",
+      "sport": "Volleyball",
       "levelLabel": "Varsity",
       "vsOrAt": "@",
-      "opponentComplete": "East Liverpool Tournament",
+      "opponentComplete": "Springfield Local",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "0a627f85-6a14-4dd1-a060-8ee6ee95fd7f",
+      "eventDate": "2027-08-24",
+      "sport": "Volleyball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Niles Red Dragons",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "9efeb5a2-8275-4716-ad90-045bf24de8c8",
+      "eventDate": "2027-08-26",
+      "sport": "Volleyball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "South Range Raiders",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "30c0a8f0-144d-454d-91af-1cce1252421a",
+      "eventDate": "2027-08-31",
+      "sport": "Volleyball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Lakeview Bulldogs",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "d65bda16-7afe-475b-a841-3b54c9a819ea",
+      "eventDate": "2027-09-02",
+      "sport": "Volleyball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "vs",
+      "opponentComplete": "Girard Indians",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "9ca2a228-1f1a-47b7-9e9b-3dd1cff1b13b",
+      "eventDate": "2027-09-07",
+      "sport": "Volleyball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Hubbard Eagles",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "d960aa3a-e08f-4110-8b43-db8659946462",
+      "eventDate": "2027-09-09",
+      "sport": "Volleyball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Salem Quakers",
       "isCancelled": false,
       "isPostponed": false,
       "teamScore": null,
@@ -16,5 +106,6 @@
       "result": null
     }
   ],
+  "removed": [],
   "changed": []
 }
