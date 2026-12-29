@@ -1107,10 +1107,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 57,
+    "opponentScore": 18,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Springfield High School",
+        "teamScore": 57,
+        "opponentScore": 18,
+        "result": "Win"
+      }
+    ],
     "_time24": "18:00"
   },
   {

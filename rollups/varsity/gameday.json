@@ -1,19 +1,5 @@
 [
   {
-    "eventDate": "2026-12-28",
-    "cleanDate": "12/28",
-    "sport": "Girls Basketball",
-    "eventTime": "06:00 PM",
-    "vsOrAt": "vs",
-    "homeOrAway": "Home",
-    "opponent": "Springfield",
-    "opponentMascot": "Tigers",
-    "opponentComplete": "Springfield Tigers",
-    "location": "Poland Seminary High School",
-    "postSlug": "2026-12-28_girls-basketball",
-    "posterFile": "2026-12-28_girls-basketball.jpg"
-  },
-  {
     "eventDate": "2026-12-29",
     "cleanDate": "12/29",
     "sport": "Boys Basketball",
@@ -292,5 +278,19 @@
     "location": "Alliance High School",
     "postSlug": "2027-01-17_girls-wrestling",
     "posterFile": "2027-01-17_girls-wrestling.jpg"
+  },
+  {
+    "eventDate": "2027-01-19",
+    "cleanDate": "01/19",
+    "sport": "Boys Basketball",
+    "eventTime": "07:00 PM",
+    "vsOrAt": "vs",
+    "homeOrAway": "Home",
+    "opponent": "Lakeview",
+    "opponentMascot": "Bulldogs",
+    "opponentComplete": "Lakeview Bulldogs",
+    "location": "Poland Seminary High School",
+    "postSlug": "2027-01-19_boys-basketball",
+    "posterFile": "2027-01-19_boys-basketball.jpg"
   }
 ]
