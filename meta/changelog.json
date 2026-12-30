@@ -1,25 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-23T04:44:00.619Z",
-    "added": [],
-    "removed": [
-      {
-        "eventId": "93593bd5-5b46-43a3-adee-f560da046c53",
-        "eventDate": "2025-08-22",
-        "sport": "Football",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Salem Quakers",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      }
-    ],
-    "changed": []
-  },
-  {
     "generatedAt": "2026-08-23T10:11:31.055Z",
     "added": [],
     "removed": [],
@@ -21569,5 +21549,34 @@
       }
     ],
     "changed": []
+  },
+  {
+    "generatedAt": "2026-12-30T04:20:51.093Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "eventId": "f3e30297-93ee-487e-961a-3b8c25962884",
+        "eventDate": "2026-12-29",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Campbell Red Devils",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": 61,
+        "opponentScore": 31,
+        "result": "Win",
+        "fields": [
+          "result"
+        ],
+        "before": {
+          "result": null
+        },
+        "after": {
+          "result": "Win"
+        }
+      }
+    ]
   }
 ]

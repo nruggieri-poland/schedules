@@ -1,203 +1,29 @@
 {
-  "generatedAt": "2026-12-29T18:29:39.608Z",
-  "added": [
+  "generatedAt": "2026-12-30T04:20:51.093Z",
+  "added": [],
+  "removed": [],
+  "changed": [
     {
-      "eventId": "653dc4bd-4a2d-42d0-85c2-f9edfe9b408e",
-      "eventDate": "2027-09-14",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Struthers Wildcats",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "bd7e80bc-57f5-4eb2-b381-37565224673b",
-      "eventDate": "2027-09-16",
-      "sport": "Volleyball",
+      "eventId": "f3e30297-93ee-487e-961a-3b8c25962884",
+      "eventDate": "2026-12-29",
+      "sport": "Boys Basketball",
       "levelLabel": "Varsity",
       "vsOrAt": "@",
-      "opponentComplete": "Niles Red Dragons",
+      "opponentComplete": "Campbell Red Devils",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "cfbcfdc7-cc2b-428d-b9ea-8db4e388b213",
-      "eventDate": "2027-09-21",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "South Range Raiders",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "23f3bc67-0ffa-46a2-87c8-26c4238b57b7",
-      "eventDate": "2027-09-22",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Cardinal Mooney Cardinals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "84634170-f9c7-4bdf-804d-8678d7adce5c",
-      "eventDate": "2027-09-23",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Lakeview Bulldogs",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "f8c19cfc-98bd-41c8-ad1d-fe3f256db196",
-      "eventDate": "2027-09-27",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "United Golden Eagles",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "f01c9a46-f685-4dce-a132-a953b1099186",
-      "eventDate": "2027-09-28",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Girard Indians",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "82f23b8a-e75e-4940-9327-7ac788292a9d",
-      "eventDate": "2027-09-30",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Hubbard Eagles",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "a0a8dc11-c937-4ff8-b66b-7de55350f39b",
-      "eventDate": "2027-10-04",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Lowellville Rockets",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "99567f1c-333c-4ab4-80a6-9eb93f98eb33",
-      "eventDate": "2027-10-05",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Salem Quakers",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "c99412d7-0d43-4e62-b66e-512d861374ca",
-      "eventDate": "2027-10-07",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Struthers Wildcats",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "c02887e6-b087-4ae3-8a92-d26962cb401a",
-      "eventDate": "2027-10-11",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Boardman Spartans",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "9be2b713-bbf0-4bc7-bebc-112f8fd42764",
-      "eventDate": "2027-10-13",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Jackson-Milton Bluejays",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    },
-    {
-      "eventId": "4bed835f-3524-4f19-85ce-21ee632c77df",
-      "eventDate": "2027-10-14",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "@",
-      "opponentComplete": "Canfield Cardinals",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
+      "teamScore": 61,
+      "opponentScore": 31,
+      "result": "Win",
+      "fields": [
+        "result"
+      ],
+      "before": {
+        "result": null
+      },
+      "after": {
+        "result": "Win"
+      }
     }
-  ],
-  "removed": [
-    {
-      "eventId": "d6f7a35e-d0ee-400b-b52d-8649d6b1f19f",
-      "eventDate": "2027-08-17",
-      "sport": "Volleyball",
-      "levelLabel": "Varsity",
-      "vsOrAt": "vs",
-      "opponentComplete": "Champion Golden Flashes",
-      "isCancelled": false,
-      "isPostponed": false,
-      "teamScore": null,
-      "opponentScore": null,
-      "result": null
-    }
-  ],
-  "changed": []
+  ]
 }
