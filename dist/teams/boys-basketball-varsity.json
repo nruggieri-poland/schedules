@@ -1151,10 +1151,17 @@
     "isPostponed": false,
     "isTimeTBD": false,
     "conferenceGame": false,
-    "teamScore": null,
-    "opponentScore": null,
-    "result": null,
-    "allResults": [],
+    "teamScore": 61,
+    "opponentScore": 31,
+    "result": "Win",
+    "allResults": [
+      {
+        "opponentName": "Campbell Memorial High School",
+        "teamScore": 61,
+        "opponentScore": 31,
+        "result": "Win"
+      }
+    ],
     "_time24": "19:00"
   },
   {
