@@ -1,29 +1,33 @@
 {
-  "generatedAt": "2026-12-30T04:20:51.093Z",
+  "generatedAt": "2026-12-30T12:04:50.397Z",
   "added": [],
-  "removed": [],
-  "changed": [
+  "removed": [
     {
-      "eventId": "f3e30297-93ee-487e-961a-3b8c25962884",
-      "eventDate": "2026-12-29",
-      "sport": "Boys Basketball",
-      "levelLabel": "Varsity",
+      "eventId": "5e79d444-e1cb-4fab-b186-ab6e2c3f1d40",
+      "eventDate": "2025-12-29",
+      "sport": "Girls Basketball",
+      "levelLabel": "JV",
       "vsOrAt": "@",
-      "opponentComplete": "Campbell Red Devils",
+      "opponentComplete": "Salem Quakers",
       "isCancelled": false,
       "isPostponed": false,
-      "teamScore": 61,
-      "opponentScore": 31,
-      "result": "Win",
-      "fields": [
-        "result"
-      ],
-      "before": {
-        "result": null
-      },
-      "after": {
-        "result": "Win"
-      }
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
+    },
+    {
+      "eventId": "7bedf880-1f24-4e4c-abe8-a426e93f066b",
+      "eventDate": "2025-12-29",
+      "sport": "Girls Basketball",
+      "levelLabel": "Varsity",
+      "vsOrAt": "@",
+      "opponentComplete": "Salem Quakers",
+      "isCancelled": false,
+      "isPostponed": false,
+      "teamScore": null,
+      "opponentScore": null,
+      "result": null
     }
-  ]
+  ],
+  "changed": []
 }
