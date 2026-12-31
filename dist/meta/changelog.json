@@ -1,51 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-24T04:56:09.737Z",
-    "added": [],
-    "removed": [
-      {
-        "eventId": "a57a2e96-8f9b-4408-a73b-8f05a34011c7",
-        "eventDate": "2025-08-23",
-        "sport": "Cross Country",
-        "levelLabel": "Middle School",
-        "vsOrAt": "@",
-        "opponentComplete": "Billy Goat Invitational",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      },
-      {
-        "eventId": "300ae109-bd1c-4d1d-8a8d-10724e80dfac",
-        "eventDate": "2025-08-23",
-        "sport": "Football",
-        "levelLabel": "JV",
-        "vsOrAt": "vs",
-        "opponentComplete": "Salem Quakers",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      },
-      {
-        "eventId": "ff99e3e7-b480-4671-a8bf-841f0552c010",
-        "eventDate": "2025-08-23",
-        "sport": "Cross Country",
-        "levelLabel": "Varsity",
-        "vsOrAt": "@",
-        "opponentComplete": "Billy Goat Invitational",
-        "isCancelled": false,
-        "isPostponed": false,
-        "teamScore": null,
-        "opponentScore": null,
-        "result": null
-      }
-    ],
-    "changed": []
-  },
-  {
     "generatedAt": "2026-08-24T11:28:11.054Z",
     "added": [],
     "removed": [],
@@ -22009,6 +21963,52 @@
       }
     ],
     "removed": [],
+    "changed": []
+  },
+  {
+    "generatedAt": "2026-12-31T12:40:24.908Z",
+    "added": [],
+    "removed": [
+      {
+        "eventId": "bb132efb-d087-4c58-82e9-3e1202178552",
+        "eventDate": "2025-12-30",
+        "sport": "Boys Basketball",
+        "levelLabel": "Freshman",
+        "vsOrAt": "@",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "b8c372ed-f6a9-4da3-8b8b-1fb1fc17b078",
+        "eventDate": "2025-12-30",
+        "sport": "Boys Basketball",
+        "levelLabel": "JV",
+        "vsOrAt": "@",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      },
+      {
+        "eventId": "34fc3c13-8fbd-45ad-ba82-d0904303398b",
+        "eventDate": "2025-12-30",
+        "sport": "Boys Basketball",
+        "levelLabel": "Varsity",
+        "vsOrAt": "@",
+        "opponentComplete": "Canfield Cardinals",
+        "isCancelled": false,
+        "isPostponed": false,
+        "teamScore": null,
+        "opponentScore": null,
+        "result": null
+      }
+    ],
     "changed": []
   }
 ]
